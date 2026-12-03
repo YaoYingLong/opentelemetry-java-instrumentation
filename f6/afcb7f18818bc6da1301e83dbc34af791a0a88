@@ -1,0 +1,1539 @@
+smoke-tests-otel-starter/spring-boot-3/src/test/java/io/opentelemetry/spring/smoketest/OtelSpringStarterSmokeTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 31
+testing/testing-common/test-field-targets/src/main/java/library/UntransformableKeyClass.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-17
+instrumentation/akka/akka-actor-2.3/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/akkaactor/v2_3/forkjoin/AkkaForkJoinTaskInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 16,20,58-59,61
+instrumentation/lettuce/lettuce-5.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/lettuce/v5_0/LettuceAsyncClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 29,156,176,186,210,672-680,683-686,688,693,696-697,699-723,726,735-739,741,854-857,860-865,868-873
+instrumentation/spring/spring-ws-2.0/test-schema/src/main/schema/hello.xsd
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-35
+instrumentation/jaxrs/jaxrs-annotations-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v1_0/JaxrsServerSpanNaming.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-33
+instrumentation/vertx/vertx-redis-client/vertx-redis-client-4.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/vertx/redisclient/v4_0/VertxRedisClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 24,28,158,564-566,570,573,585-588,591-596,599-604,607-612,629
+javaagent/src/test/java/io/opentelemetry/javaagent/IntegrationTestUtils.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 98-102
+instrumentation/executors/bootstrap/src/main/java/io/opentelemetry/javaagent/bootstrap/executors/TaskAdviceHelper.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 16-17,20,26
+instrumentation/hibernate/hibernate-6.0/javaagent/src/hibernate7Test/java/io/opentelemetry/javaagent/instrumentation/hibernate/v7_0/SessionTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 10,104,138,170,174,204,237,299,302,306-308,643-644,648,652
+instrumentation/jms/jms-1.1/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/jms/v1_1/AbstractJms1Test.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 67,69,72,78,433-438
+instrumentation/executors/bootstrap/src/main/java/io/opentelemetry/javaagent/bootstrap/executors/ExecutorAdviceHelper.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 68
+instrumentation/jedis/jedis-3.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/jedis/v3_0/Jedis30ClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 24,114,479-483,622,640-643,663,677,701,715,739,753,760-767,770-771,773,778,782-783,785-786,793-800,803-804,809,814,818-819,821-822,845-848,851-858,861-868,875-878,881-888,891-898
+instrumentation/google-http-client-1.19/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/googlehttpclient/v1_19/AbstractGoogleHttpClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 19,116
+instrumentation/http-url-connection/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/httpurlconnection/HttpUrlConnectionTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 21,140,182,233,286,326
+instrumentation/graphql-java/README.md
+  s_56ec1eb8fd528a::t_2fc0414526581c 9
+javaagent-tooling/src/test/java/io/opentelemetry/javaagent/tooling/ExtensionClassLoaderTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 13,137-138
+instrumentation/vertx/vertx-redis-client/vertx-redis-client-4.0/javaagent/src/unitTests/java/io/vertx/redis/client/impl/RedisConnectionManagerUtilTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-48
+instrumentation/rabbitmq-2.7/javaagent/src/reactorTest/java/io/opentelemetry/javaagent/instrumentation/rabbitmq/v2_7/ReactorRabbitMqTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 53
+instrumentation/rocketmq/rocketmq-client-4.8/library/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-2,18-27,29-36
+instrumentation/jsf/jsf-myfaces-1.2/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/jsf/myfaces/v1_2/Myfaces12Test.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-15
+testing/testing-common/src/test/java/io/opentelemetry/instrumentation/testing/junit/AutoCleanupExtensionTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 68-107
+instrumentation/micrometer/micrometer-1.5/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/micrometer/v1_5/MicrometerSingletons.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 18,37-39
+instrumentation/spymemcached-2.12/javaagent/src/unitTests/java/io/opentelemetry/javaagent/instrumentation/spymemcached/v2_12/SpymemcachedRequestTargetTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 221-222,230-231,269-270
+instrumentation/executors/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/executors/RunnableInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 14,44-46
+instrumentation/spring/spring-webflux/spring-webflux-5.0/testing/src/main/java/io/opentelemetry/instrumentation/spring/webflux/server/AbstractControllerSpringWebFluxServerTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 54-74
+instrumentation/spring/spring-rabbit-1.1/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/spring/rabbit/v1_1/SpringRabbitMqTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 9,186-187
+.github/workflows/publish-smoke-test-early-jdk8-images.yml
+  s_56ec1eb8fd528a::t_2fc0414526581c 60
+.github/workflows/publish-smoke-test-quarkus-images.yml
+  s_56ec1eb8fd528a::t_2fc0414526581c 34
+instrumentation/netty/netty-4.1/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/netty/v4_1/SingleThreadEventExecutorInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 46
+instrumentation/kubernetes-client-7.0/javaagent/src/version20Test/java/io/opentelemetry/javaagent/instrumentation/kubernetesclient/v7_0/KubernetesClientVer20Test.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 19,105,163,217,281
+instrumentation/hibernate/hibernate-reactive-1.0/javaagent/src/hibernateReactive1Test/java/io/opentelemetry/javaagent/instrumentation/hibernate/reactive/v1_0/HibernateReactiveTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 17,53,71,292
+instrumentation/opentelemetry-instrumentation-annotations-1.16/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/instrumentationannotations/v1_16/AddingSpanAttributesInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,57-60
+instrumentation/pulsar/pulsar-2.8/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/pulsar/v2_8/telemetry/MessageTextMapGetter.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 11
+instrumentation/runtime-telemetry/test-webapp/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-35
+instrumentation/apache-dubbo-2.7/testing/src/main/java/io/opentelemetry/instrumentation/apachedubbo/v2_7/AbstractDubboTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 21,25,168,284,511,519,558,564,669,723,865,883-885
+instrumentation/runtime-telemetry/test-webapp/src/test/java/io/opentelemetry/javaagent/instrumentation/runtimetelemetry/JarAnalyzerTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-167
+instrumentation/spring/spring-integration-4.1/library/src/main/java/io/opentelemetry/instrumentation/spring/integration/v4_1/MessageHeadersSetter.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 18,28-29
+instrumentation/vertx/vertx-sql-client/vertx-sql-client-4.0/javaagent/src/vertx42Test/java/io/opentelemetry/javaagent/instrumentation/vertx/sqlclient/v4_0/VertxSqlClientServerListTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 17,182,191,194,204,206,225
+instrumentation/spring/spring-batch-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/spring/batch/v3_0/item/JsrChunkProcessorInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 48,56,67,75,86,94
+instrumentation/spring/spring-boot-actuator-autoconfigure-2.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/spring/boot/actuator/autoconfigure/v2_0/OpenTelemetryMeterRegistryAutoConfiguration.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8-9,40
+instrumentation/graphql-java/graphql-java-12.0/library/src/test/java/io/opentelemetry/instrumentation/graphql/v12_0/GraphqlTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 26,28-32
+instrumentation/hbase/hbase-client-2.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/hbase/client/v2_0/HbaseInstrumentationModule.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 29-30
+javaagent-tooling/src/main/java/io/opentelemetry/javaagent/tooling/instrumentation/TypeTransformerImpl.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8-9,54
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-annotations-2.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v2_0/JaxRs2AnnotationsInstrumentationTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-289
+instrumentation/rxjava/rxjava-common-3.0/library/src/main/java/io/opentelemetry/instrumentation/rxjava/common/v3_0/TracingSingleObserver.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 31-32
+instrumentation/couchbase/couchbase-2.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/couchbase/v2_0/CouchbaseClusterTargetInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 31,46
+instrumentation/spring/spring-boot-autoconfigure/src/test/java/io/opentelemetry/instrumentation/spring/autoconfigure/internal/instrumentation/thread/ThreadDetailsAutoConfigurationTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-48
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-common-2.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v2_0/test/JaxRsSuperClassTestResource.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-11
+smoke-tests/images/quarkus/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 20,24
+instrumentation/clickhouse/clickhouse-client-v2-0.8/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-2,22-29
+instrumentation/aws-lambda/aws-lambda-events-2.2/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/awslambdaevents/v2_2/AwsLambdaRequestHandlerInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 118-119,127-131
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-common-3.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v3_0/JaxRsFilterTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-59
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-common-3.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v3_0/JaxRsHttpServerTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-28
+docs/contributing/writing-instrumentation-module.md
+  s_56ec1eb8fd528a::t_2fc0414526581c 212,219,223-225
+instrumentation/servlet/servlet-5.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/servlet/v5_0/service/JakartaServletServiceAdvice.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 91,148
+instrumentation/rxjava/rxjava-common-3.0/library/src/main/java/io/opentelemetry/instrumentation/rxjava/common/v3_0/TracingCompletableObserver.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 31-32
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-2.0-payara-testing/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 16
+instrumentation/reactor/reactor-netty/reactor-netty-0.9/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/reactornetty/v0_9/ReactorNettyConnectionSpanTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 20,78,87,99,129,143,159
+instrumentation/spring/spring-webflux/spring-webflux-5.3/library/src/main/java/io/opentelemetry/instrumentation/spring/webflux/v5_3/WebfluxServerHttpAttributesGetter.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 23,153-157
+instrumentation-api-incubator/src/main/java/io/opentelemetry/instrumentation/api/incubator/semconv/http/HttpClientUrlTemplate.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 17-19,21-22
+instrumentation/spring/spring-webflux/spring-webflux-5.3/library/src/main/java/io/opentelemetry/instrumentation/spring/webflux/v5_3/TelemetryProducingWebFilter.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 157
+instrumentation/hibernate/hibernate-6.0/javaagent/src/hibernate6Test/java/io/opentelemetry/javaagent/instrumentation/hibernate/v6_0/SessionTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 10,97,128,162,166,196,229,291,294,299-301,731-732,736,740
+instrumentation-api-incubator/src/test/java/io/opentelemetry/instrumentation/api/incubator/semconv/rpc/RpcInstrumenterTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 12,14-15,105-107,127
+instrumentation/runtime-telemetry/test-webapp/src/test/java/io/opentelemetry/javaagent/instrumentation/runtimetelemetry/JarDetailsTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-114
+instrumentation/servlet/servlet-3.0/metadata.yaml
+  s_56ec1eb8fd528a::t_2fc0414526581c 64
+smoke-tests-otel-starter/spring-boot-2/src/test/java/io/opentelemetry/spring/smoketest/OtelSpringStarterSmokeTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 30
+instrumentation/pekko/pekko-http-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/pekkohttp/v1_0/server/route/PathMatcherStaticInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 9,25-29
+instrumentation/rxjava/rxjava-2.0/library/src/main/java/io/opentelemetry/instrumentation/rxjava/v2_0/TracingParallelFlowable.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 31-32
+instrumentation/rxjava/rxjava-3.0/library/src/main/java/io/opentelemetry/instrumentation/rxjava/v3_0/TracingAssembly.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 50-52
+instrumentation/micrometer/micrometer-1.5/library/src/main/java/io/opentelemetry/instrumentation/micrometer/v1_5/OpenTelemetryMeterRegistry.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 63,72,79,218-222
+instrumentation/hbase/hbase-client-common-1.0/testing/src/main/java/io/opentelemetry/javaagent/instrumentation/hbase/testing/AbstractHbaseTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 25-26,428-429,431,434-443,448,454-455,458-460,463
+instrumentation/grpc-1.6/library/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 41-52
+instrumentation/reactor/reactor-netty/reactor-netty-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/reactornetty/v1_0/TransportConnectorInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 81
+instrumentation/hibernate/hibernate-procedure-call-4.3/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/hibernate/procedure/call/v4_3/ProcedureCallTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,12,111,128,170,177
+testing/testing-common/test-field-targets/src/main/java/library/KeyClass.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-35
+instrumentation/elasticsearch/elasticsearch-rest-common-5.0/javaagent/src/unitTests/java/io/opentelemetry/javaagent/instrumentation/elasticsearch/rest/common/v5_0/JacksonElasticsearchQuerySanitizerTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 178
+gradle-plugins/gradle/wrapper/gradle-wrapper.properties
+  s_56ec1eb8fd528a::t_2fc0414526581c 3-4
+instrumentation/kafka/kafka-clients/kafka-clients-0.11/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/kafkaclients/v0_11/KafkaConsumerInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 106-107
+instrumentation/liberty/compile-stub/src/main/java/com/ibm/wsspi/genericbnf/HeaderField.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8
+instrumentation/grpc-1.6/testing/src/main/java/io/opentelemetry/instrumentation/grpc/v1_6/AbstractGrpcStreamingTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,21,42-43,45,57,63-67,74-78,122,124,223-230,233,235,244-251,254,284,298,328,330,363-364,368,370,375-376,380,430,432
+instrumentation/spring/spring-batch-3.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/spring/batch/v3_0/basic/SpringBatchTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 49-51,74-76,106-109,141-143,176-178,218-220,249-252
+instrumentation/clickhouse/clickhouse-client-v2-0.8/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/clickhouse/clientv2/v0_8/ClickHouseClientV2InstrumentationModule.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 19
+instrumentation/hibernate/hibernate-reactive-1.0/hibernate-reactive-2.0-testing/src/main/java/io/opentelemetry/javaagent/instrumentation/hibernate/reactive/v2_0/AbstractHibernateReactiveTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 17,285
+instrumentation/armeria/armeria-grpc-1.14/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/armeria/grpc/v1_14/ArmeriaGrpcServiceBuilderInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 12,36-38,41
+instrumentation/grpc-1.6/library/src/test/java/io/opentelemetry/instrumentation/grpc/v1_6/GrpcTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 73,89
+.github/workflows/update-latest-dep-versions.yml
+  s_56ec1eb8fd528a::t_2fc0414526581c 118
+instrumentation/elasticsearch/elasticsearch-transport-6.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/elasticsearch/transport/v6_0/Elasticsearch6NodeFactory.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-26
+instrumentation/java-http-client/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/javahttpclient/HttpClientInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 52,116-118,122-123,127,131-133,135-137,141-152,155-158,160,172,176,180
+instrumentation/jedis/jedis-4.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/jedis/v4_0/JedisCluster40ClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 243-247
+instrumentation/jmx-metrics/library/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 39-41
+instrumentation/log4j/log4j-appender-2.17/library/src/test/java/io/opentelemetry/instrumentation/log4j/appender/v2_17/LogReplayOpenTelemetryAppenderTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 115-116,149-150
+instrumentation/logback/logback-mdc-1.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/logback/v1_0/LogbackTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 21,25
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-common-2.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v2_0/test/Resource.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-62
+instrumentation/twilio-6.6/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 30
+instrumentation/opensearch/opensearch-java-3.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/opensearch/v3_0/OpenSearchQuerySanitizationDisabledJsonbTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 20,102
+instrumentation/vertx/vertx-redis-client/vertx-redis-client-4.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/vertx/redisclient/v4_0/RedisStandaloneConnectionInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 135,138-139,177,179
+instrumentation/log4j/log4j-appender-2.17/javaagent/src/test/java/io/opentelemetry/instrumentation/log4j/appender/v2_17/Log4jMapMessageSelectorTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,60
+instrumentation/couchbase/couchbase-3.2/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/couchbase/v3_2/CouchbaseClient32Test.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 113,130-141
+instrumentation/cassandra/cassandra-4.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/cassandra/v4_0/TracingCqlSession.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 119,121,123-127
+instrumentation-api-incubator/src/test/java/io/opentelemetry/instrumentation/api/incubator/semconv/service/internal/ServiceMappingResolverTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8-9,200,202,208,210
+javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 414
+instrumentation/spring/spring-boot-autoconfigure/src/main/java/io/opentelemetry/instrumentation/spring/autoconfigure/internal/instrumentation/thread/ThreadDetailsAutoConfiguration.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8-9,12-13,15,22-24
+instrumentation/kafka/kafka-clients/kafka-clients-0.11/testing/src/main/java/io/opentelemetry/instrumentation/kafkaclients/common/v0_11/internal/KafkaClientBaseTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 10,196,198-204,219,222-223,255-258,262,270-271
+instrumentation/opentelemetry-api/opentelemetry-api-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/opentelemetryapi/v1_0/SpanInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 33
+mise.toml
+  s_56ec1eb8fd528a::t_2fc0414526581c 6
+instrumentation/netty/netty-4.1/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/netty/v4_1/Netty41ConnectionSpanTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 17,132,144,174,188
+instrumentation/executors/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/executors/CallableInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 14,45-47
+instrumentation/spring/spring-boot-actuator-autoconfigure-2.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/spring/boot/actuator/autoconfigure/v2_0/ActuatorTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 9,15,28-30,90-178
+instrumentation/vertx/vertx-sql-client/vertx-sql-client-4.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/vertx/sqlclient/v4_0/QueryResultBuilderInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,13,43-44,61-62
+instrumentation-api/src/main/java/io/opentelemetry/instrumentation/api/internal/cache/concurrentlinkedhashmap/package-info.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 18
+testing/testing-common/src/main/java/io/opentelemetry/instrumentation/testing/util/ExperimentalAttributeAssertions.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-83
+instrumentation/aws-sdk/aws-sdk-2.2/testing/src/main/java/io/opentelemetry/instrumentation/awssdk/v2_2/AbstractAws2SqsBaseTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 64-66,68,70,72,74,76-77,139-140,172-178
+instrumentation/hibernate/hibernate-6.0/spring-testing/src/test/java/spring/jpa/SpringJpaTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,12,69,89,107,122,151,169,200,231,252,260,268
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-common-3.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v3_0/JaxRsJettyHttpServerTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-49
+instrumentation/jsf/jsf-mojarra-1.2/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/jsf/mojarra/v1_2/Mojarra12Test.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-15
+instrumentation/opentelemetry-api/opentelemetry-api-1.65/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/opentelemetryapi/v1_65/incubator/OpenTelemetryApiIncubatorInstrumentationModule.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 31-32
+instrumentation/redisson/redisson-3.17/javaagent/src/unitTests/java/org/redisson/config/ConfigServerTargetTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-198
+instrumentation/spring/spring-integration-4.1/library/src/main/java/io/opentelemetry/instrumentation/spring/integration/v4_1/TracingChannelInterceptor.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 137,253
+instrumentation/spring/spring-batch-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/spring/batch/v3_0/AdviceScope.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 30,45
+testing/javaagent-test-exporters/src/main/java/io/opentelemetry/javaagent/testing/exporter/AgentTestingExporterFactory.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8-9,25,29,33,42,52,59
+instrumentation/logback/logback-appender-1.0/library/README.md
+  s_56ec1eb8fd528a::t_2fc0414526581c 127-131,141-146,167-168
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-annotations-2.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v2_0/JavaInterfaces.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-73
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-common-3.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v3_0/test/JaxRsTestExceptionMapper.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-16
+instrumentation/aws-sdk/aws-sdk-2.2/library/src/test/java/io/opentelemetry/instrumentation/awssdk/v2_2/internal/SqsTracingListTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,219-222,280-282,351-353,438-441
+instrumentation/hibernate/hibernate-3.3/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/hibernate/v3_3/QueryTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,15,22-36,38,42,45-63,66-71,74,76-113
+instrumentation/spring/spring-batch-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/spring/batch/v3_0/item/SimpleChunkProviderInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 42,50
+instrumentation/opensearch/opensearch-java-3.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/opensearch/v3_0/OpenSearchCaptureSearchQueryTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 20,83,140,220,248
+instrumentation/jsf/jsf-myfaces-1.2/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 22-23
+instrumentation/pulsar/pulsar-2.8/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/pulsar/v2_8/PulsarClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 30,36,51,59-60,64,66-68,194,201-204,242,249,251-253,301,308,310-312,361,368-371,409,417-418,422,424-426,478,486-487,491,493-495,539-544,549,557-558,562,627-632,637,644,705,712,714,732,750,757
+instrumentation/servlet/servlet-2.2/metadata.yaml
+  s_56ec1eb8fd528a::t_2fc0414526581c 62
+instrumentation/spring/spring-cloud-aws-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/spring/cloud/aws/v3_0/SpringAwsUtil.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 94,96,113
+instrumentation/thrift-0.13/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/thrift/v0_13/ThriftAsyncProcessFunctionInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 51
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-common-2.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v2_0/JaxRsFilterTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-59
+instrumentation-api-incubator/src/test/java/io/opentelemetry/instrumentation/api/incubator/semconv/db/SqlQueryAnalyzerUtilCacheTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 20,26-29
+.github/instructions/javaagent.instructions.md
+  s_56ec1eb8fd528a::t_2fc0414526581c 2,22-34,46-50,69-80,99-100,123-127,193-198
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-common-2.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v2_0/test/JaxRsInterfaceClassTestResource.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-9
+instrumentation/hibernate/hibernate-6.0/javaagent/src/hibernate7Test/java/io/opentelemetry/javaagent/instrumentation/hibernate/v7_0/ProcedureCallTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,10,107,124,168,175
+instrumentation/hibernate/hibernate-6.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/hibernate/v6_0/EntityManagerTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,10,93,103,114,148,353-354,358,362
+instrumentation/jmx-metrics/test-apps/test-camel-app/src/main/resources/application.properties
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-3
+instrumentation/reactor/reactor-netty/reactor-netty-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/reactornetty/v1_0/ResponseReceiverInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 99-110,165,182,202,222,238
+instrumentation/couchbase/couchbase-common-3.0/javaagent/src/unitTests/java/io/opentelemetry/javaagent/instrumentation/couchbase/common/v3_0/CouchbaseTracerTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 17,168,185
+instrumentation/thrift-0.13/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/thrift/v0_13/ThriftFrameBufferInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 61,70
+instrumentation/jmx-metrics/test-apps/test-webapp/src/main/webapp/META-INF/context.xml
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-4
+smoke-tests/extensions/test-app/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-19
+testing/testing-common/integration-tests/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 8-9
+muzzle/src/main/java/io/opentelemetry/javaagent/tooling/BytecodeWithUrl.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 15-17,19-20
+instrumentation/influxdb-2.4/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/influxdb/v2_4/InfluxDbCallbackInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,11,40,43
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-2.0-jersey-2.0/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 33,35,43
+instrumentation/jaxrs/jaxrs-annotations-1.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v1_0/JavaInterfaces.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-73
+instrumentation/akka/akka-actor-2.3/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/akkaactor/v2_3/AkkaActorCellInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 13,43,46-49,63,66-69
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-common-2.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v2_0/test/JaxRsInterface.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-16
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-annotations-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v3_0/JaxrsAsyncResponseInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-97
+instrumentation/jms/jms-1.1/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jms/v1_1/JmsMessageConsumerInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 73,81,110,118
+.github/instructions/spring-boot-starter.instructions.md
+  s_56ec1eb8fd528a::t_2fc0414526581c 26-28,30-33
+instrumentation/graphql-java/graphql-java-common-12.0/testing/src/main/java/io/opentelemetry/instrumentation/graphql/common/v12_0/AbstractGraphqlTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 38,55,79-90,95-100,102,215,222-225,265-266,391,398-401,446,520,526-529,532-535,537
+instrumentation/ktor/ktor-common-2.0/library/src/test/kotlin/io/opentelemetry/instrumentation/ktor/common/v2_0/KtorClientHeaderSelectorTest.kt
+  s_56ec1eb8fd528a::t_2fc0414526581c 41-42,45,55-57
+instrumentation/kafka/kafka-clients/kafka-clients-0.11/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/kafkaclients/v0_11/KafkaProducerInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 59,62,65-66,98,104-106,108-115
+instrumentation/netty/netty-4.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/netty/v4_0/NettyChannelPipelineInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 32,67-68,70
+instrumentation/hystrix-1.4/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 37
+instrumentation/opentelemetry-api/opentelemetry-api-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/opentelemetryapi/v1_0/OpenTelemetryInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 38,40,43
+instrumentation/pekko/pekko-actor-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/pekkoactor/v1_0/PekkoUnstartedCellInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,43
+instrumentation/spring/spring-boot-autoconfigure/src/main/resources/META-INF/additional-spring-configuration-metadata.json
+  s_56ec1eb8fd528a::t_2fc0414526581c 688-692
+instrumentation/scala-forkjoin-2.8/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 17
+instrumentation/undertow-1.4/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/undertow/v1_4/HandlerInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 65,78
+instrumentation/spymemcached-2.12/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/spymemcached/v2_12/MemcachedConnectionInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 56-57
+instrumentation/vertx/vertx-rx-java-3.5/javaagent/src/version35Test/java/io/opentelemetry/javaagent/instrumentation/vertx/rx/v3_5/server/VertxReactivePropagationTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 16
+instrumentation/jboss-logmanager/jboss-logmanager-appender-1.1/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/jbosslogmanager/appender/v1_1/JbossLogmanagerTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 170-177
+.github/workflows/metadata-update.yml
+  s_56ec1eb8fd528a::t_2fc0414526581c 165
+instrumentation/aws-sdk/aws-sdk-2.2/library/src/main/java/io/opentelemetry/instrumentation/awssdk/v2_2/internal/DocumentUnmarshaller.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 35
+smoke-tests/extensions/test-extension/src/main/java/io/opentelemetry/smoketest/extensions/inlined/SmokeInlinedInstrumentationModule.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-31
+examples/distro/gradle/wrapper/gradle-wrapper.properties
+  s_56ec1eb8fd528a::t_2fc0414526581c 3-4
+instrumentation/jedis/jedis-4.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/jedis/v4_0/JedisSentinel40ClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8-9,103-107,147-151,156-160,193-197
+instrumentation/rxjava/rxjava-2.0/library/src/main/java/io/opentelemetry/instrumentation/rxjava/v2_0/TracingSingleObserver.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 31-32
+instrumentation/spring/spring-integration-4.1/library/src/main/java/io/opentelemetry/instrumentation/spring/integration/v4_1/SpringIntegrationTelemetryBuilder.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 135
+instrumentation/aws-sdk/aws-sdk-1.11/testing/src/main/java/io/opentelemetry/instrumentation/awssdk/v1_11/AbstractSqsSuppressReceiveSpansTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 41,161-167,169-170,174,180,183-194,196-197,199,213-223,232,237-254,269-270,272-290,353-354,370-373,375-376,397-398
+instrumentation-api-incubator/src/test/java/io/opentelemetry/instrumentation/api/incubator/config/internal/UserConfigTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 22-23
+smoke-tests/src/test/java/io/opentelemetry/smoketest/ExtensionsSmokeTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 44
+smoke-tests-otel-starter/spring-boot-4/src/test/java/io/opentelemetry/spring/smoketest/OtelSpringStarterSmokeTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 37
+instrumentation/vertx/vertx-sql-client/vertx-sql-client-5.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/vertx/sqlclient/v5_0/VertxSqlClientConnectionPoolState.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 9,28
+testing/testing-common/integration-tests/src/main/java/context/ContextTestInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 11-12,14,25-29,32,44-45
+instrumentation/redisson/redisson-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/redisson/v3_0/RedisConnectionInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 69
+.github/scripts/copilot-cli/package.json
+  s_56ec1eb8fd528a::t_2fc0414526581c 4
+instrumentation/opentelemetry-api/opentelemetry-api-1.50/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/opentelemetryapi/v1_50/OpenTelemetryApiInstrumentationModule.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 40
+.github/workflows/ossf-scorecard.yml
+  s_56ec1eb8fd528a::t_2fc0414526581c 19,27
+instrumentation/jaxrs/jaxrs-annotations-1.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v1_0/JaxRsAnnotations1InstrumentationTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-286
+instrumentation/jaxrs/jaxrs-annotations-1.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v1_0/Resource.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-55
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-3.0-jersey-3.0/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 30,32,40
+instrumentation/pekko/pekko-remote-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/pekkoremote/v1_0/classic/EndpointWriterInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 60
+instrumentation/hibernate/hibernate-3.3/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 63
+instrumentation/jedis/jedis-2.0/javaagent/src/version272Test/java/io/opentelemetry/javaagent/instrumentation/jedis/v2_0/JedisProtocolCommandTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-107
+instrumentation/rxjava/rxjava-2.0/library/src/main/java/io/opentelemetry/instrumentation/rxjava/v2_0/TracingObserver.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 33-34
+instrumentation/camel-2.20/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/camel/v2_20/CamelSingletons.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 15,21,41,112,164-181
+instrumentation/couchbase/couchbase-2.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/couchbase/v2_0/CouchbaseConnectionStrings.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 16,107-108
+instrumentation/elasticsearch/elasticsearch-transport-6.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/elasticsearch/transport/v6_0/Elasticsearch6NodeClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-14
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-annotations-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v3_0/JaxrsAnnotationsSingletons.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-28
+instrumentation/ratpack/ratpack-1.7/library/src/main/java/io/opentelemetry/instrumentation/ratpack/v1_7/internal/OpenTelemetryFallbackErrorHandler.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 32-34
+instrumentation/rxjava/rxjava-2.0/library/src/test/java/io/opentelemetry/instrumentation/rxjava/v2_0/RxJava2AsyncOperationEndStrategyTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,136,152,157,287,303,308,414,431,436,554,570,575,681,698,702,820,837,840,901,918,922
+instrumentation/spring/spring-webmvc/spring-webmvc-3.1/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/spring/webmvc/v3_1/HandlerAdapterInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 67,93,103,113
+.github/scripts/check-package-names.sh
+  s_56ec1eb8fd528a::t_2fc0414526581c 92-93
+instrumentation/micrometer/micrometer-1.5/library/src/main/java/io/opentelemetry/instrumentation/micrometer/v1_5/internal/Internal.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 22-24,53-61
+instrumentation/opentelemetry-instrumentation-api/opentelemetry-instrumentation-api-1.14/test-instrumentation/src/main/java/io/opentelemetry/javaagent/instrumentation/testing/AgentSpanTestingInstrumenter.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-86
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-common-2.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v2_0/test/JaxRsSubResourceLocatorTestResource.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-19
+instrumentation/clickhouse/clickhouse-client-v1-0.5/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/clickhouse/clientv1/v0_5/ClickHouseClientV1InstrumentationModule.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 22
+instrumentation/clickhouse/clickhouse-client-v2-0.8/javaagent/src/unitTests/java/io/opentelemetry/javaagent/instrumentation/clickhouse/clientv2/v0_8/ClickHouseClientV2SingletonsTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-163
+instrumentation/couchbase/couchbase-3.1/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/couchbase/v3_1/CouchbaseClient31Test.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 124,136-143,190-195
+instrumentation/jmx-metrics/library/src/test/java/io/opentelemetry/instrumentation/jmx/internal/engine/MetricAggregationTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,185-186,191-192
+instrumentation/rabbitmq-2.7/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/rabbitmq/v2_7/RabbitMqTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 822,824,1101
+instrumentation/rxjava/rxjava-3.1.1/library/src/main/java/io/opentelemetry/instrumentation/rxjava/v3_1_1/TracingParallelFlowable.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 31-32
+instrumentation/kafka/kafka-clients/kafka-clients-0.11/javaagent/src/unitTests/java/io/opentelemetry/javaagent/instrumentation/kafkaclients/v0_11/KafkaConsumerBatchStateTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 23,34,45,57
+instrumentation/logback/logback-mdc-1.0/javaagent/src/loggingKeysTest/java/io/opentelemetry/javaagent/instrumentation/logback/v1_0/LogbackWithLoggingKeysTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 16,20
+.github/copilot-instructions.md
+  s_56ec1eb8fd528a::t_2fc0414526581c 30-32
+instrumentation/kafka/kafka-clients/kafka-clients-0.11/bootstrap/src/main/java/io/opentelemetry/javaagent/bootstrap/kafka/KafkaConsumerBatchState.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 11,26
+instrumentation/spring/spring-boot-actuator-autoconfigure-2.0/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 33
+instrumentation/tomcat/tomcat-10.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/tomcat/v10_0/TomcatHandlerTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 124
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-common-3.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v3_0/test/JaxRsApplicationPathTestApplication.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-11
+.github/instructions/java-tests.instructions.md
+  s_56ec1eb8fd528a::t_2fc0414526581c 22-24,38-39,45-46,90-91,105-108,115-116,129-131,157-162,168-177,185-200,203-204,285-291,307-313
+instrumentation-api-incubator/src/test/java/io/opentelemetry/instrumentation/api/incubator/semconv/genai/internal/GenAiExceptionEventExtractorsTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 14,51
+instrumentation-docs/src/main/java/io/opentelemetry/instrumentation/docs/auditors/SupportedLibrariesAuditor.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 18,24,32-33,105,108-109,195
+testing/testing-common/test-field-targets/src/main/java/library/KeyInterface.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-8
+instrumentation/jedis/jedis-2.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jedis/v2_0/JedisConnectionInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,12,47-48,56-58,61-62,227-229,249,252
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-common-2.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v2_0/test/JaxRsApplicationPathTestApplication.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-11
+instrumentation/opensearch/opensearch-java-3.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/opensearch/v3_0/OpenSearchBodyExtractorTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 20,108
+javaagent-tooling/src/main/java/io/opentelemetry/javaagent/tooling/LoggingCustomizer.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 15-17
+instrumentation/liberty/compile-stub/src/main/java/com/ibm/wsspi/http/HttpResponse.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 10
+instrumentation-api-incubator/src/test/java/io/opentelemetry/instrumentation/api/incubator/semconv/messaging/internal/MessagingExceptionEventExtractorsTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 14,94
+instrumentation/jmx-metrics/test-apps/test-weblogic-app/src/main/java/io/opentelemetry/instrumentation/jmx/weblogictest/WeblogicTestApplication.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-210
+instrumentation-docs/src/test/java/io/opentelemetry/instrumentation/docs/auditors/SuppressionListAuditorTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 24-25,33-49
+instrumentation/spring/spring-rmi-4.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/spring/rmi/v4_0/server/ServerInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 61,86,91,100,108
+instrumentation/graphql-java/graphql-java-20.0/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 32,34-36,38-39,41-43,47,49-50,53-54
+.github/instructions/configuration.instructions.md
+  s_56ec1eb8fd528a::t_2fc0414526581c 15,60-63,80-83,85-86,125-128,131-133
+instrumentation/log4j/log4j-appender-2.17/library/src/main/java/io/opentelemetry/instrumentation/log4j/appender/v2_17/OpenTelemetryAppender.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 257,275-283,295-303,318-320
+instrumentation/opensearch/opensearch-java-3.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/opensearch/v3_0/AbstractOpenSearchTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 21,110,155
+.github/instructions/instruction-authoring.instructions.md
+  s_56ec1eb8fd528a::t_2fc0414526581c 10-15
+examples/extension/gradle/wrapper/gradle-wrapper.properties
+  s_56ec1eb8fd528a::t_2fc0414526581c 3-4
+instrumentation/aws-sdk/aws-sdk-1.11/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/awssdk/v1_11/TracingRequestHandler.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 36,85,89
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-common-3.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v3_0/test/JaxRsInterfaceClassTestResourceSuper.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-15
+instrumentation/akka/akka-actor-2.3/javaagent/src/test/scala/io/opentelemetry/javaagent/instrumentation/akkaactor/AkkaSchedulerTest.scala
+  s_56ec1eb8fd528a::t_2fc0414526581c 9-13,15-19,23,26-28,33,39,42,44,52-67
+instrumentation/jaxrs/jaxrs-annotations-1.0/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-48
+instrumentation/logback/logback-appender-1.0/library/src/test/java/io/opentelemetry/instrumentation/logback/appender/v1_0/LogReplayOpenTelemetryAppenderTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 20,38-40
+instrumentation/azure-core/azure-core-1.53/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/azurecore/v1_53/SuppressNestedClientHelper.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 19,23
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-2.0-resteasy-common-3.0/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 11
+instrumentation/kafka/kafka-clients/kafka-clients-common-0.11/library/src/test/java/io/opentelemetry/instrumentation/kafkaclients/common/v0_11/internal/TracingIteratorTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-103
+instrumentation/pekko/pekko-http-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/pekkohttp/v1_0/server/ParsingErrorHandlerInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 74-77
+instrumentation/rocketmq/rocketmq-client-4.8/testing/src/main/java/io/opentelemetry/instrumentation/rocketmqclient/v4_8/AbstractRocketMqClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 9,37,39,104-109,191-193,207-210,333-335,349-352,366,512-513,587-589,591-592,606-609,611-612,639-640,654-657
+instrumentation/sofa-rpc-5.4/testing/src/main/java/io/opentelemetry/instrumentation/sofarpc/v5_4/AbstractSofaRpcTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 21,25,187,291,442,452,472,496,517,557,622,632,672
+smoke-tests-otel-starter/spring-smoke-testing/src/main/java/io/opentelemetry/spring/smoketest/HttpSpanDataAssert.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 39
+instrumentation/camel-2.20/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/camel/v2_20/SuppressionTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 15,59
+instrumentation/thrift-0.13/testing/src/main/java/io/opentelemetry/instrumentation/thrift/v0_13/AbstractThriftTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 37,307,531
+testing/javaagent-test-exporters/src/main/java/io/opentelemetry/javaagent/testing/exporter/AgentTestingCustomizer.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8-10,32,35,41,45,86
+instrumentation/graphql-java/graphql-java-12.0/library/src/main/java/io/opentelemetry/instrumentation/graphql/v12_0/GraphQLTelemetryBuilder.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 17,26-28,31-32,62
+instrumentation/executors/javaagent-common/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-9
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-common-2.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v2_0/test/JaxRsTestApplication.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-55
+custom-checks/src/main/java/io/opentelemetry/javaagent/customchecks/OtelUnnecessarilyFullyQualified.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 121-124,325,358-366
+instrumentation/spring/spring-batch-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/spring/batch/v3_0/item/SimpleChunkProcessorInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 47,55,66,75
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-2.0-resteasy-3.0/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 45,47,57
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-2.0-tomee-testing/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 13
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-common-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/common/v3_0/Jaxrs3HandlerData.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-62
+instrumentation/reactor/reactor-netty/reactor-netty-1.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/reactornetty/v1_0/AbstractReactorNettyHttpClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 19,140,143-146,161-178,187-188,190,217-218,294
+smoke-tests/images/servlet/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 315-316,320,325-328,330
+smoke-tests/images/fake-backend/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 32
+instrumentation/spymemcached-2.12/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/spymemcached/v2_12/SpymemcachedRequestContext.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 86,96
+instrumentation/spymemcached-2.12/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/spymemcached/v2_12/SpymemcachedTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 264
+javaagent-extension-api/src/main/java/io/opentelemetry/javaagent/extension/instrumentation/internal/AgentDistributionConfig.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 230
+instrumentation/rxjava/rxjava-2.0/library/src/main/java/io/opentelemetry/instrumentation/rxjava/v2_0/TracingAssembly.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 46-48
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-annotations-2.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v2_0/DefaultRequestContextInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-125
+instrumentation/hibernate/hibernate-3.3/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/hibernate/v3_3/CriteriaTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 53
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-annotations-2.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v2_0/JaxrsAnnotationsInstrumentationModule.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-48
+instrumentation/opentelemetry-api/opentelemetry-api-1.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/opentelemetryapi/v1_0/DefaultEnablementTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 32,35
+instrumentation/jms/jms-1.1/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jms/v1_1/JmsConsumerInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 79,90,112,118
+instrumentation/spring/spring-web/spring-web-6.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/spring/web/v6_0/RestTemplateInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 45
+instrumentation-api/src/main/java/io/opentelemetry/instrumentation/api/internal/cache/weaklockfree/AbstractWeakConcurrentMap.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 23,41-44,52
+.github/scripts/draft-release-notes/fetch.py
+  s_56ec1eb8fd528a::t_2fc0414526581c 231
+instrumentation/spring/spring-webflux/spring-webflux-5.0/testing/src/main/java/io/opentelemetry/instrumentation/spring/webflux/server/AbstractSpringWebfluxTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 449-468
+instrumentation/vertx/vertx-sql-client/vertx-sql-client-5.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/vertx/sqlclient/v5_0/VertxSqlClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 27,105-106,1345,1548,1583,1630,1648,1671,1752,1777,1808,1864,1922,1961,2056,2094-2095,2097-2108,2110-2124,2129,2135-2139,2144-2145,2152-2153,2158,2161-2163,2243,2304
+.github/workflows/survey-on-merged-pr.yml
+  s_56ec1eb8fd528a::t_2fc0414526581c 14
+benchmark-overhead/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 23
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-annotations-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v3_0/ContainerRequestFilterInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-56
+instrumentation/ktor/ktor-3.0/javaagent/src/externalJobTest/kotlin/io/opentelemetry/javaagent/instrumentation/ktor/v3_0/KtorServerExternalJobTest.kt
+  s_56ec1eb8fd528a::t_2fc0414526581c 42,54-59,66-69,75,87-88,91,95-98
+instrumentation/pekko/pekko-http-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/pekkohttp/v1_0/client/HttpExtClientInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 41,51-52
+instrumentation/pekko/pekko-http-1.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/pekkohttp/v1_0/PekkoStreamAsyncInputTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 61,73-77
+conventions/src/main/kotlin/otel.spring-native-test-conventions.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 14
+instrumentation/aws-sdk/aws-sdk-1.11/testing/src/main/java/io/opentelemetry/instrumentation/awssdk/v1_11/AbstractSqsTracingTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,31,230,271,319
+instrumentation/cassandra/cassandra-common-4.0/testing/src/main/java/io/opentelemetry/cassandra/common/v4_0/AbstractCassandraTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 72-73,75,77-79,90
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-2.0-jersey-2.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/v2_0/jersey/v2_0/JerseyRequestContextInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 13-15
+instrumentation/grails-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/grails/v3_0/UrlMappingsInfoHandlerAdapterInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 32
+instrumentation/kafka/kafka-streams-0.11/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/kafkastreams/v0_11/KafkaStreamsBaseTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 115
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-annotations-2.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v2_0/JaxrsAnnotationsSingletons.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-28
+instrumentation/servlet/servlet-5.0/metadata.yaml
+  s_56ec1eb8fd528a::t_2fc0414526581c 62
+instrumentation/java-util-logging/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jul/JavaUtilLoggingInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 18,48-53,59-62
+instrumentation/camel-2.20/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 116
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-2.0-resteasy-3.1/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/v2_0/resteasy/v3_1/Resteasy31RequestContextInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 13-15
+instrumentation/hibernate/hibernate-reactive-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/hibernate/reactive/v1_0/mutiny/ContextOperator.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 37,39
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-common-3.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v3_0/test/JaxRsSubResourceLocatorTestResource.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-19
+instrumentation/vertx/vertx-http-client/vertx-http-client-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/vertx/httpclient/v3_0/HttpRequestInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 104,136
+instrumentation/aws-lambda/aws-lambda-events-common-2.2/library/src/main/java/io/opentelemetry/instrumentation/awslambdaevents/common/v2_2/internal/SqsEventSpanLinksExtractor.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 20-21,36,38
+instrumentation/nats/nats-2.17/library/src/test/java/io/opentelemetry/instrumentation/nats/v2_17/NatsDispatcherTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 25
+instrumentation/spring/spring-kafka-2.7/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/spring/kafka/v2_7/SpringKafkaProcessingOwnership.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 27
+instrumentation/jmx-metrics/test-apps/test-weblogic-app/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-25
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-common-3.0/testing/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-10
+instrumentation/ktor/ktor-3.0/library/src/version343Test/kotlin/io/opentelemetry/instrumentation/ktor/v3_0/KtorServerContextTest.kt
+  s_56ec1eb8fd528a::t_2fc0414526581c 44-45,59,62-63,70-71,73,77,87-88,91,95-97
+instrumentation/micrometer/micrometer-1.5/library/src/main/java/io/opentelemetry/instrumentation/micrometer/v1_5/OpenTelemetryMeterRegistryBuilder.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 36,45,83
+instrumentation/spring/spring-ws-2.0/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 38
+.github/workflows/release-update-cloudfoundry-index.yml
+  s_56ec1eb8fd528a::t_2fc0414526581c 75
+instrumentation/rxjava/rxjava-common-3.0/library/src/main/java/io/opentelemetry/instrumentation/rxjava/common/v3_0/TracingMaybeObserver.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 31-32
+instrumentation-docs/src/test/java/io/opentelemetry/instrumentation/docs/auditors/SupportedLibrariesAuditorTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 23-24,32-53,59,62,64-65,70,76,86
+instrumentation/methods/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/methods/MethodInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 71-72
+instrumentation/reactor/reactor-3.1/library/src/main/java/io/opentelemetry/instrumentation/reactor/v3_1/ContextPropagationOperator.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 49-50
+instrumentation/undertow-1.4/metadata.yaml
+  s_56ec1eb8fd528a::t_2fc0414526581c 12
+testing/testing-common/src/main/java/io/opentelemetry/instrumentation/testing/junit/message/MessageHeaderUtil.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 11-15,18-22
+instrumentation/servlet/servlet-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/servlet/v3_0/Servlet3AsyncStartAdvice.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 12,29,31-33,35-36
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-common-3.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v3_0/test/JaxRsInterfaceClassTestResource.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-9
+instrumentation/camel-2.20/javaagent/src/unitTests/java/io/opentelemetry/javaagent/instrumentation/camel/v2_20/KafkaCamelOwnershipTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 33
+instrumentation/cassandra/cassandra-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/cassandra/v3_0/TracingSession.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 131-135,149-153,167-171,184-188
+instrumentation/opensearch/opensearch-java-3.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/opensearch/v3_0/OpenSearchCaptureSearchQueryJsonbTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 20,109,155
+instrumentation/hibernate/hibernate-6.0/javaagent/src/hibernate6Test/java/io/opentelemetry/javaagent/instrumentation/hibernate/v6_0/ProcedureCallTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,10,107,124,168,175
+instrumentation/spring/spring-kafka-2.7/library/src/test/java/io/opentelemetry/instrumentation/spring/kafka/v2_7/SpringKafkaInterceptorTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 249-262,266,270,272-282,289-290
+javaagent-tooling/src/testExceptionHandler/java/io/opentelemetry/javaagent/tooling/bytebuddy/ExceptionHandlerTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,53-54,60,62
+instrumentation/apache-httpclient/apache-httpclient-5.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/apachehttpclient/v5_0/ApacheHttpAsyncClientInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 155-156,158
+instrumentation/aws-sdk/aws-sdk-1.11/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/awssdk/v1_11/AwsHttpClientInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,56,58
+.github/workflows/fossa.yml
+  s_56ec1eb8fd528a::t_2fc0414526581c 30
+instrumentation/graphql-java/graphql-java-20.0/library/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 22-50,58
+instrumentation/netty/netty-3.8/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/netty/v3_8/NettyChannelPipelineInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 17,69-70,72,101-102,104
+instrumentation/rxjava/rxjava-3.0/library/src/main/java/io/opentelemetry/instrumentation/rxjava/v3_0/TracingSubscriber.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 31-32
+instrumentation/sofa-rpc-5.4/library/src/test/java/io/opentelemetry/instrumentation/sofarpc/v5_4/SofaRpcTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 15,41,67-76,78,80-111,113-116,118,133-167,171,176,186,202,226
+instrumentation/kubernetes-client-7.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/kubernetesclient/v7_0/ApiClientInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 67,101
+instrumentation/spring/spring-boot-actuator-autoconfigure-2.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/spring/boot/actuator/autoconfigure/v2_0/CompositeMeterRegistryInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,13-14,36-38,50-72
+instrumentation/runtime-telemetry/library/src/main/java17/io/opentelemetry/instrumentation/runtimetelemetry/internal/buffer/DirectBufferStatisticsHandler.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 35,99-100
+instrumentation/spring/spring-security-config-6.0/metadata.yaml
+  s_56ec1eb8fd528a::t_2fc0414526581c 7-8
+instrumentation-api-incubator/src/test/java/io/opentelemetry/instrumentation/api/incubator/semconv/rpc/internal/RpcExceptionEventExtractorsTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 14,70
+instrumentation/pekko/pekko-actor-1.0/javaagent/src/test/scala/io/opentelemetry/javaagent/instrumentation/pekkoactor/v1_0/PekkoSchedulerTest.scala
+  s_56ec1eb8fd528a::t_2fc0414526581c 8-12,16-20,24,27-29,34,40,43,45,54-69
+testing/testing-common/src/main/java/io/opentelemetry/instrumentation/testing/junit/http/AbstractHttpClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 38,47,225,1304,1306,1479
+instrumentation/jedis/jedis-2.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jedis/v2_0/JedisRequest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 32-37
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-2.0-cxf-3.2/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 10,34,36,45
+instrumentation/lettuce/lettuce-4.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/lettuce/v4_0/LettuceAsyncClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 25,62,195,348,688-696,699-701,703,708,711-712,714-737,740,745,750-752,754,855,858-862,865-869
+instrumentation/r2dbc-1.0/testing/src/main/java/io/opentelemetry/instrumentation/r2dbc/v1_0/AbstractR2dbcStatementTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 19,27-28,197,254,384-437,458-459,461-472,479-482,485-490,493-498
+instrumentation/redisson/redisson-3.0/javaagent/src/unitTests/java/org/redisson/config/ConfigServerTargetTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-194
+.github/workflows/auto-update-otel-sdk.yml
+  s_56ec1eb8fd528a::t_2fc0414526581c 32
+instrumentation/jetty/jetty-8.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jetty/v8_0/Jetty8InstrumentationModule.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 79
+testing/testing-common/test-field-targets/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-3
+instrumentation/jmx-metrics/test-apps/test-camel-app/src/main/java/io/opentelemetry/instrumentation/jmx/cameltest/CamelTestApplication.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-23
+instrumentation/hibernate/hibernate-procedure-call-4.3/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/hibernate/procedure/call/v4_3/HibernateInstrumentationModule.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 20
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-annotations-2.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v2_0/JaxrsAnnotationsInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-183
+instrumentation/pulsar/pulsar-2.8/javaagent/src/unitTests/java/io/opentelemetry/javaagent/instrumentation/pulsar/v2_8/MessageListenerInstrumentationTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 22,40,42-65,79,84
+instrumentation/opentelemetry-api/opentelemetry-api-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/opentelemetryapi/v1_0/ContextStorageWrappersInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 37,44
+instrumentation/reactor/reactor-kafka-1.0/javaagent/src/unitTests/java/io/opentelemetry/javaagent/instrumentation/reactor/kafka/v1_0/ReactorKafkaOwnershipTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 241,244
+instrumentation/rxjava/rxjava-2.0/library/src/main/java/io/opentelemetry/instrumentation/rxjava/v2_0/TracingSubscriber.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 31-32
+instrumentation-api-incubator/src/test/java/io/opentelemetry/instrumentation/api/incubator/semconv/rpc/RpcClientMetricsTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 14,75,119
+instrumentation/jaxrs/jaxrs-annotations-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v1_0/JaxrsCodeAttributesGetter.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-21
+instrumentation-docs/src/main/java/io/opentelemetry/instrumentation/docs/parsers/TelemetryParser.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 46,49,52,55,58,61,64
+instrumentation/kafka/kafka-clients/kafka-clients-0.11/javaagent/src/unitTests/java/io/opentelemetry/javaagent/instrumentation/kafkaclients/v0_11/KafkaConsumerBatchSelectionTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,11,20,35-37,40-41,45-46,62,75,92,101-194,198,207,227,273,279,300,306,323,339,341,352,367,393,406,421,433,452,464,486,499,519,535,547,560
+instrumentation/internal/internal-class-loader/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/internal/classloader/ResourceInjectionInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 40
+instrumentation/rxjava/rxjava-2.0/library/src/main/java/io/opentelemetry/instrumentation/rxjava/v2_0/TracingCompletableObserver.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 31-32
+instrumentation/hibernate/hibernate-6.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/hibernate/v6_0/CriteriaTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,10,77,93
+instrumentation/graphql-java/graphql-java-12.0/library/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 18-34,39
+instrumentation/spymemcached-2.12/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/spymemcached/v2_12/OptimizedOperationInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,34
+instrumentation/vertx/vertx-kafka-client-3.6/testing/src/main/java/io/opentelemetry/javaagent/instrumentation/vertx/kafka/AbstractBatchRecordsNoReceiveTelemetryVertxKafkaTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 70
+instrumentation/aws-sdk/aws-sdk-1.11/testing/src/main/java/io/opentelemetry/instrumentation/awssdk/v1_11/AbstractAwsSdkTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8-10,17-19
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-annotations-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v3_0/JaxrsAnnotationsInstrumentationModule.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-48
+instrumentation/reactor/reactor-netty/reactor-netty-0.9/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/reactornetty/v0_9/AbstractReactorNettyHttpClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 130,133-136,151-168,177-178,180,211-212
+instrumentation/elasticsearch/elasticsearch-transport-common-5.0/testing/src/main/java/io/opentelemetry/javaagent/instrumentation/elasticsearch/transport/common/v5_0/AbstractElasticsearchNodeClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 167
+instrumentation/kafka/kafka-streams-0.11/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/kafkastreams/v0_11/KafkaStreamsDefaultTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 141-150,184-191,209-210,228
+instrumentation/resources/library/src/main/java/io/opentelemetry/instrumentation/resources/CgroupV1ContainerIdExtractor.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 81
+instrumentation/jaxws/jaxws-2.0-axis2-1.6/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxws/v2_0/axis2/v1_6/Axis2Helper.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 35
+instrumentation/servlet/servlet-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/servlet/v3_0/Servlet3Advice.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 86,138
+instrumentation/jmx-metrics/test-apps/test-webapp/README.md
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-4
+instrumentation/kafka/kafka-clients/kafka-clients-common-0.11/library/src/main/java/io/opentelemetry/instrumentation/kafkaclients/common/v0_11/internal/TracingIterator.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 29,48-52,78-82,93
+instrumentation-api-incubator/src/main/java/io/opentelemetry/instrumentation/api/incubator/config/internal/UserConfig.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 28-29,50-51
+instrumentation/jaxrs/jaxrs-annotations-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v1_0/JaxrsSingletons.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-37
+instrumentation/jedis/jedis-2.0/javaagent/src/unitTests/java/io/opentelemetry/javaagent/instrumentation/jedis/v2_0/JedisNetworkAttributesGetterTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 14,16,31,87,117,145,178,211,362,366,371,376,423-425,449,467-468,737-746
+instrumentation/jetty/jetty-12.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jetty/v12_0/Jetty12Helper.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 12,29,31-57,60-78,80-89
+instrumentation/nats/nats-2.17/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/nats/v2_17/ConnectionPublishInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,37-40
+instrumentation/graphql-java/graphql-java-20.0/library/src/test/java/io/opentelemetry/instrumentation/graphql/v20_0/GraphqlTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 38,40-47,87,93,97,150,155,159,224,229,233
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-common-2.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v2_0/test/JaxRsTestResource.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-183
+instrumentation/jaxrs/jaxrs-annotations-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v1_0/JaxrsAnnotationsInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-122
+instrumentation/powerjob-4.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/powerjob/v4_0/PowerJobBasicProcessorTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 302-310
+instrumentation/pulsar/pulsar-2.8/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/pulsar/v2_8/telemetry/PulsarBatchRequestSpanLinksExtractor.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 18,32
+instrumentation/sofa-rpc-5.4/testing/src/main/java/io/opentelemetry/instrumentation/sofarpc/v5_4/AbstractSofaRpcTraceChainTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 21,167,203,345
+instrumentation/jmx-metrics/test-apps/test-webapp/src/main/webapp/WEB-INF/jboss-web.xml
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-4
+instrumentation/jsf/jsf-mojarra-1.2/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 55-57
+instrumentation/akka/akka-actor-2.3/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 61
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-common-3.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v3_0/test/JaxRsTestResource.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-183
+instrumentation/couchbase/couchbase-common/testing/src/main/java/io/opentelemetry/instrumentation/couchbase/springdata/AbstractCouchbaseSpringRepositoryTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 23,49-52,54-55
+instrumentation/lettuce/lettuce-5.1/library/src/main/java/io/lettuce/core/protocol/OtelCommandArgsUtil.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 17
+instrumentation/pekko/pekko-http-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/pekkohttp/v1_0/server/tapir/TapirPathInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,23-26
+instrumentation/opentelemetry-instrumentation-api/opentelemetry-instrumentation-api-1.14/test-instrumentation/src/main/java/io/opentelemetry/javaagent/instrumentation/testing/AgentSpanTestingInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-94
+instrumentation/reactor/reactor-kafka-1.0/testing/src/main/java/io/opentelemetry/javaagent/instrumentation/reactor/kafka/v1_0/AbstractReactorKafkaTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 259-262,304-307
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-annotations-3.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v3_0/JaxRs3AnnotationsInstrumentationTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-290
+instrumentation/rocketmq/rocketmq-client-5.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/rocketmqclient/v5_0/AbstractRocketMqClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 554-555,567-568
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-common-2.0/testing/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-10
+instrumentation/rxjava/rxjava-3.0/library/src/main/java/io/opentelemetry/instrumentation/rxjava/v3_0/TracingParallelFlowable.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 31-32
+instrumentation/dropwizard/dropwizard-testing/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 7
+instrumentation/hibernate/hibernate-4.0/javaagent/src/test/java/spring/jpa/SpringJpaTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 12,90,132,158,217
+instrumentation/rmi/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/rmi/RmiTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 19,152
+instrumentation/spring/spring-security-config-6.0/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 46-47
+.github/workflows/publish-smoke-test-security-manager-images.yml
+  s_56ec1eb8fd528a::t_2fc0414526581c 30
+instrumentation/rxjava/rxjava-3.1.1/library/src/main/java/io/opentelemetry/instrumentation/rxjava/v3_1_1/TracingSubscriber.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 31-32
+instrumentation/nats/nats-2.17/library/src/test/java/io/opentelemetry/instrumentation/nats/v2_17/NatsPublishTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 24
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-common-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/common/v3_0/AbstractRequestContextInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-34
+.github/workflows/publish-smoke-test-grpc-images.yml
+  s_56ec1eb8fd528a::t_2fc0414526581c 30
+instrumentation/azure-core/azure-core-1.36/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/azurecore/v1_36/SuppressNestedClientHelper.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 19,23
+instrumentation/influxdb-2.4/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/influxdb/v2_4/InfluxDbQuerySanitizationDisabledTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 10,53
+instrumentation/vertx/vertx-kafka-client-3.6/javaagent/src/unitTests/java/io/opentelemetry/javaagent/instrumentation/vertx/kafkaclient/v3_6/VertxKafkaOwnershipTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 233,236
+testing/javaagent-test-exporters/src/main/java/io/opentelemetry/javaagent/testing/exporter/TestExportersUtil.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8-11,18-20
+smoke-tests/extensions/test-app/src/main/java/io/opentelemetry/smoketest/extensions/app/AppMain.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-95
+instrumentation/quartz-2.0/library/src/main/java/io/opentelemetry/instrumentation/quartz/v2_0/TracingJobListener.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 48
+.github/workflows/publish-smoke-test-play-images.yml
+  s_56ec1eb8fd528a::t_2fc0414526581c 30
+instrumentation/executors/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 16
+instrumentation/geode-1.4/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/geode/v1_4/GeodeServerProcess.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 139-140
+.github/instructions/testing-modes.instructions.md
+  s_56ec1eb8fd528a::t_2fc0414526581c 50-52,95-96,113-114,122-139,142-144
+instrumentation/jmx-metrics/test-apps/test-camel-app/README.md
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-4
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-common-3.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v3_0/test/JaxRsSuperClassTestResourceSuper.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-18
+instrumentation/spring/spring-integration-4.1/testing/src/main/java/io/opentelemetry/javaagent/instrumentation/spring/integration/v4_1/AbstractSpringIntegrationTracingTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,541-542
+instrumentation/elasticsearch/elasticsearch-rest-common-5.0/javaagent/src/unitTests/java/io/opentelemetry/javaagent/instrumentation/elasticsearch/rest/common/v5_0/ElasticsearchEndpointDefinitionTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-41
+instrumentation/jaxrs/jaxrs-annotations-1.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v1_0/JerseyTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-164
+custom-checks/src/test/java/io/opentelemetry/javaagent/customchecks/OtelUnnecessarilyFullyQualifiedTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 240-305
+instrumentation/reactor/reactor-netty/reactor-netty-1.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/reactornetty/v1_0/ReactorNettyBaseUrlOnlyTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 23,123
+instrumentation/rabbitmq-2.7/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/rabbitmq/v2_7/RabbitChannelInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 15,45,220-221,293-294,365-367,383-384
+instrumentation/rediscala-1.8/javaagent/src/test/scala/io/opentelemetry/javaagent/instrumentation/rediscala/v1_8/RediscalaClientTest.scala
+  s_56ec1eb8fd528a::t_2fc0414526581c 567-571,577,596,601,606,726-728,732-734,738-743,747-753,757-762
+instrumentation/spring/spring-ai-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/spring/ai/v1_0/SpringAiStreamTracing.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 100-101,110-111,218,220-224
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-common-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/common/v3_0/Jaxrs3RequestContextHelper.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-25
+instrumentation/spring/spring-cloud-aws-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/spring/cloud/aws/v3_0/AcknowledgementExecutionContextInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 11,42-43
+.github/scripts/draft-release-notes/test_fetch.py
+  s_56ec1eb8fd528a::t_2fc0414526581c 82-97
+.github/instructions/java-style.instructions.md
+  s_56ec1eb8fd528a::t_2fc0414526581c 58,69-88
+.github/instructions/instrumentation.instructions.md
+  s_56ec1eb8fd528a::t_2fc0414526581c 30-32
+instrumentation-api-incubator/src/test/java/io/opentelemetry/instrumentation/api/incubator/semconv/db/internal/DbExceptionEventExtractorsTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 14,51
+instrumentation/aws-sdk/aws-sdk-2.2/testing/src/main/java/io/opentelemetry/instrumentation/awssdk/v2_2/AbstractAws2SqsTracingTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,212,244,282
+instrumentation-api-incubator/src/test/java/io/opentelemetry/instrumentation/api/incubator/semconv/service/ServerServiceAttributesExtractorTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 9,103,118
+instrumentation/pulsar/pulsar-2.8/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/pulsar/v2_8/telemetry/PulsarSingletons.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 112,159
+instrumentation/grpc-1.6/testing/src/main/java/io/opentelemetry/instrumentation/grpc/v1_6/AbstractGrpcTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,24,71,73,107-109,120-126,223-230,233,235,256-263,266,349-356,359,361,379-386,389,481-488,491,493,511-518,521,586-590,594,596,608-612,622,704-708,711,714,729,819-823,826,843,862,994-1001,1004,1006,1024-1031,1034,1122-1129,1133,1135,1153-1160,1164,1256-1263,1268,1270,1288-1295,1300,1338-1339,1368-1375,1378,1380,1398-1405,1408,1708,1728
+instrumentation/vertx/vertx-sql-client/vertx-sql-client-common-4.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/vertx/sqlclient/common/v4_0/VertxSqlClientUtil.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 82
+instrumentation/jaxws/jaxws-2.0-cxf-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxws/v2_0/cxf/v3_0/CxfHelper.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 36
+instrumentation/jaxrs/jaxrs-annotations-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v1_0/JaxrsInstrumentationModule.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-45
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-common-2.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v2_0/JaxRsHttpServerTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-86
+instrumentation/armeria/armeria-1.3/library/src/test/java/io/opentelemetry/instrumentation/armeria/v1_3/ArmeriaHeaderSelectorTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 214-217
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-common-3.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v3_0/test/JaxRsSuperClassTestResource.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-11
+instrumentation/netty/netty-4.1/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/netty/v4_1/Netty41ClientSslTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 17,140,152,199,211
+instrumentation/liberty/liberty-20.0/metadata.yaml
+  s_56ec1eb8fd528a::t_2fc0414526581c 54
+instrumentation/liberty/compile-stub/src/main/java/com/ibm/wsspi/http/channel/HttpRequestMessage.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 11
+instrumentation/spring/spring-webflux/spring-webflux-5.0/testing/src/main/java/io/opentelemetry/instrumentation/spring/webflux/server/AbstractHandlerSpringWebFluxServerTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 53-73
+smoke-tests/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 32,111,114
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-common-2.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v2_0/JaxRsJettyHttpServerTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-49
+instrumentation/elasticsearch/elasticsearch-transport-common-5.0/testing/src/main/java/io/opentelemetry/javaagent/instrumentation/elasticsearch/transport/common/v5_0/AbstractElasticsearchTransportClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 234
+instrumentation/jedis/jedis-3.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/jedis/v3_0/JedisCluster30ClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8-9,77-79,84-87,108-110
+instrumentation-docs/src/test/java/io/opentelemetry/instrumentation/docs/utils/FileManagerTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 87-94
+instrumentation-api-incubator/src/test/java/io/opentelemetry/instrumentation/api/incubator/semconv/rpc/RpcServerMetricsTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 15,76,125
+instrumentation/lettuce/lettuce-5.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/lettuce/v5_0/LettuceMasterSlaveInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 72
+instrumentation/logback/logback-appender-1.0/library/src/main/java/io/opentelemetry/instrumentation/logback/appender/v1_0/OpenTelemetryAppender.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 392-395,409-412,428-431,486-490,503-507
+instrumentation/redisson/redisson-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/redisson/v3_0/ConnectionManagerConnectionFutureInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 49
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-annotations-3.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v3_0/JavaInterfaces.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-73
+instrumentation/jdbc/library/src/test/java/io/opentelemetry/instrumentation/jdbc/datasource/JdbcTelemetryTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 14
+instrumentation/rxjava/rxjava-3.1.1/library/src/main/java/io/opentelemetry/instrumentation/rxjava/v3_1_1/TracingConditionalSubscriber.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 31-32
+instrumentation-api-incubator/src/test/java/io/opentelemetry/instrumentation/api/incubator/semconv/rpc/RpcAttributesExtractorTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 12,224
+instrumentation/armeria/armeria-grpc-1.14/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/armeria/grpc/v1_14/ArmeriaGrpcTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 11,103,127,169
+instrumentation/pekko/pekko-http-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/pekkohttp/v1_0/server/route/DirectiveInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 9,24-28
+instrumentation/jedis/jedis-4.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/jedis/v4_0/Jedis40ClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1040-1042,1529,1909-1916,1919-1920,1922,1927,1931-1932,1934,1945-1948,1951-1958,1961-1976,1981-1982,1987,1992,1996-1997,1999,2022-2025,2028-2035,2038-2045
+instrumentation/servlet/servlet-3.0/javaagent-testing/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 45
+instrumentation/vertx/vertx-sql-client/vertx-sql-client-4.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/vertx/sqlclient/v4_0/QueryExecutorInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 75-83,85,87-88,158-162
+instrumentation/graphql-java/graphql-java-20.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/graphql/v20_0/GraphqlSingletons.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 27,43,54,64
+instrumentation/jmx-metrics/test-apps/test-camel-app/src/main/java/io/opentelemetry/instrumentation/jmx/cameltest/CamelTestRouter.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-55
+instrumentation/rxjava/rxjava-common-3.0/library/src/test/java/io/opentelemetry/instrumentation/rxjava/common/v3_0/RxJava3AsyncOperationEndStrategyTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,136,152,157,287,303,308,415,432,437,556,572,577,683,700,704,822,839,842,903,920,924
+instrumentation/vertx/vertx-sql-client/vertx-sql-client-common-4.0/javaagent/src/unitTests/java/io/opentelemetry/javaagent/instrumentation/vertx/sqlclient/common/v4_0/VertxSqlClientUtilTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,13,41-43,45-47,56-57,68,108,142-143,152,167,172-174,192-199
+instrumentation/quartz-2.0/testing/src/main/java/io/opentelemetry/instrumentation/quartz/v2_0/AbstractQuartzTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 17,46-48
+javaagent-tooling/src/test/java/io/opentelemetry/javaagent/tooling/config/ThreadDetailsCustomizerProviderTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 43
+instrumentation/aws-sdk/aws-sdk-1.11/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/awssdk/v1_11/RequestExecutorInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,49,51
+instrumentation/aws-sdk/aws-sdk-2.2/testing/src/main/java/io/opentelemetry/instrumentation/awssdk/v2_2/AbstractAwsSdkTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,18-20
+instrumentation/apache-dubbo-2.7/testing/src/main/java/io/opentelemetry/instrumentation/apachedubbo/v2_7/AbstractDubboTraceChainTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 22,186,218,364
+instrumentation/jedis/jedis-2.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/jedis/v2_0/JedisClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 23,100,256,285,310,324,349,363,391,398-405,408-409,411,418,422-423,425-426,433-440,443-444,449,456,460-461,463-464,503,522-525,528-535,538-545,552-555,558-565,568-575
+instrumentation/jedis/jedis-2.0/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 60-65
+instrumentation/netty/netty-4.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/netty/v4_0/client/Netty40ConnectionSpanTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 20,113,143
+instrumentation/servlet/servlet-3.0/javaagent-testing/src/test/java/io/opentelemetry/javaagent/instrumentation/servlet/v3_0/tomcat/Servlet3UserNameTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 94
+instrumentation/spring/spring-boot-autoconfigure/src/main/java/io/opentelemetry/instrumentation/spring/autoconfigure/internal/instrumentation/webflux/WebClientBeanPostProcessor.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 19-20
+instrumentation/hibernate/hibernate-4.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/hibernate/v4_0/EntityManagerTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,12,26-27,57-59,64-65,67-85,87-93,97,102-108,118,120,126-127,129-149,159,165-166,169-190,193-200,249,294,319
+javaagent-tooling/src/main/java/io/opentelemetry/javaagent/tooling/instrumentation/http/RegexUrlTemplateCustomizer.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,31
+instrumentation/ktor/ktor-1.0/library/src/test/kotlin/io/opentelemetry/instrumentation/ktor/v1_0/KtorServerHeaderSelectorTest.kt
+  s_56ec1eb8fd528a::t_2fc0414526581c 75-77
+instrumentation/opentelemetry-api/opentelemetry-api-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/opentelemetryapi/v1_0/ContextInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 35,42
+instrumentation/jedis/jedis-4.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jedis/v4_0/JedisConnectionInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 104-113
+instrumentation/influxdb-2.4/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/influxdb/v2_4/InfluxDbClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 12
+instrumentation/jdbc/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jdbc/PreparedStatementInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 79,86,93,149
+instrumentation/openai/openai-java-1.1/testing/src/main/java/io/opentelemetry/instrumentation/openai/v1_1/AbstractResponsesTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 33,106,179,212,283,315,500,539,572
+instrumentation/jdbc/testing/src/main/java/io/opentelemetry/instrumentation/jdbc/testing/AbstractPreparedStatementParametersTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 12
+instrumentation/aws-lambda/aws-lambda-events-common-2.2/library/src/main/java/io/opentelemetry/instrumentation/awslambdaevents/common/v2_2/internal/SqsMessageTextMapGetter.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 34
+instrumentation/jms/jms-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jms/v3_0/JmsMessageProducerInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 107,111-114,117-119,122-123,130,133-135,139-142,144,153,161-162,166-167,189,207,228-229,251-252,274-275,297-298
+.github/workflows/codeql.yml
+  s_56ec1eb8fd528a::t_2fc0414526581c 44,49,79,89,127,147,159
+instrumentation/hibernate/hibernate-4.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/hibernate/v4_0/QueryTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,12,60,84,110,175,191
+.github/instructions/messaging.instructions.md
+  s_56ec1eb8fd528a::t_2fc0414526581c 16-19,28-30,49-50
+instrumentation/liberty/liberty-dispatcher-20.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/liberty/dispatcher/v20_0/LibertyDispatcherLinkInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 26,40
+instrumentation/akka/akka-http-10.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/akkahttp/v10_0/client/HttpExtClientInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 50,52,55,65-66,68,99
+instrumentation/pekko/pekko-http-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/pekkohttp/v1_0/client/HttpHeaderSetter.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 34,36
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-common-2.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/common/v2_0/AbstractRequestContextInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-34
+instrumentation-api/src/test/java/io/opentelemetry/instrumentation/api/instrumenter/InstrumenterTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 21,266,392,428
+testing/testing-common/integration-tests/src/main/java/io/opentelemetry/javaagent/AdviceInstrumentationTestModule.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 10-11,52-53,55-56,58-59,61-62,64-65,67-71
+testing/testing-common/src/test/java/io/opentelemetry/instrumentation/testing/util/ExperimentalAttributeAssertionsTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-139
+instrumentation/jetty/jetty-12.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jetty/v12_0/Jetty12ServerInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 18,48,51-52,62-63,67,70,73,90
+instrumentation/servlet/servlet-5.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/servlet/v5_0/async/AsyncStartAdvice.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 13,32,40-41
+instrumentation/jetty/jetty-11.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jetty/v11_0/Jetty11InstrumentationModule.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 78
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-annotations-3.0/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-35
+instrumentation/spring/spring-data/spring-data-3.0/testing/src/reactiveTest/java/io/opentelemetry/javaagent/instrumentation/spring/data/v3_0/ReactiveSpringDataTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 16,84
+instrumentation/clickhouse/clickhouse-client-v1-0.5/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/clickhouse/clientv1/v0_5/ClickHouseClientV1RequestTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-89
+instrumentation/liberty/compile-stub/src/main/java/com/ibm/ws/http/channel/internal/inbound/HttpInboundServiceContextImpl.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 11
+instrumentation/elasticsearch/elasticsearch-api-client-7.16/javaagent/src/unitTests/java/io/opentelemetry/javaagent/instrumentation/elasticsearch/api/client/v7_16/ElasticsearchEndpointMapTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-100
+instrumentation/graphql-java/graphql-java-20.0/metadata.yaml
+  s_56ec1eb8fd528a::t_2fc0414526581c 7-9,11
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-annotations-3.0/metadata.yaml
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-16
+instrumentation-docs/src/main/java/io/opentelemetry/instrumentation/docs/parsers/EmittedScopeParser.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 44,136
+instrumentation/reactor/reactor-netty/reactor-netty-1.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/reactornetty/v1_0/ReactorNettyConnectionSpanTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 26,85,94,106,116,168,176,187
+examples/distro/instrumentation/servlet-3/src/test/java/com/example/javaagent/instrumentation/DemoServlet3InstrumentationTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 34,79,83
+instrumentation/rxjava/rxjava-3.0/library/src/main/java/io/opentelemetry/instrumentation/rxjava/v3_0/TracingConditionalSubscriber.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 31-32
+instrumentation/resources/library/src/main/java/io/opentelemetry/instrumentation/resources/HostIdResource.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 147
+instrumentation/graphql-java/graphql-java-12.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/graphql/v12_0/GraphqlSingletons.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 27,41,48,56
+instrumentation/openai/openai-java-1.1/testing/src/main/java/io/opentelemetry/instrumentation/openai/v1_1/AbstractChatTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 216,313,429,521,643,782,1009,1111,1141,1182,1295,1440-1441,1563
+instrumentation/couchbase/couchbase-3.2/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/couchbase/v3_2/CouchbaseEnvironmentInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 11,35-37,40
+instrumentation/opentelemetry-instrumentation-api/opentelemetry-instrumentation-api-1.14/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 28-29,40
+instrumentation/netty/netty-4.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/netty/v4_0/client/Netty40ClientSslTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 19,102,181
+instrumentation/pekko/pekko-actor-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/pekkoactor/v1_0/PekkoBatchingExecutorInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,38-41
+conventions/src/main/kotlin/otel.errorprone-conventions.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 160
+.github/workflows/sonatype-guide-dependency-audit-daily.yml
+  s_56ec1eb8fd528a::t_2fc0414526581c 54
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-common-2.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/common/v2_0/Jaxrs2HandlerData.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-62
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-common-2.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v2_0/test/SubResource.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-20
+instrumentation/nats/nats-2.17/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/nats/v2_17/ConnectionRequestInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,40-43
+instrumentation/log4j/log4j-appender-2.17/library/src/test/java/io/opentelemetry/instrumentation/log4j/appender/v2_17/OpenTelemetryAppenderTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 620,645,676-677,702,761
+instrumentation/jdbc/library/src/main/java/io/opentelemetry/instrumentation/jdbc/internal/parser/MysqlUrlParser.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 50
+instrumentation/kafka/kafka-clients/kafka-clients-0.11/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/kafkaclients/v0_11/KafkaProcessingOwnershipUtil.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 20,25,27,36,57,63
+instrumentation/spring/spring-ai-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/spring/ai/v1_0/ChatModelInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 70
+instrumentation/graphql-java/graphql-java-12.0/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 34-47
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-annotations-2.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v2_0/ContainerRequestFilterInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-55
+gradle/wrapper/gradle-wrapper.properties
+  s_56ec1eb8fd528a::t_2fc0414526581c 3-4
+instrumentation/jms/jms-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jms/v3_0/JmsMessageConsumerInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 73,81,110,118
+javaagent-tooling/src/main/java/io/opentelemetry/javaagent/tooling/bytebuddy/ExceptionHandlers.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 21,88
+instrumentation/jms/jms-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jms/v3_0/JmsConsumerInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 79,90,112,118
+instrumentation/spring/spring-boot-autoconfigure/src/main/java/io/opentelemetry/instrumentation/spring/autoconfigure/SpringConfigProvider.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 17-21
+instrumentation/lettuce/lettuce-5.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/lettuce/v5_0/LettuceClientInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 95,98,100,103-112,129
+instrumentation/spring/spring-webflux/spring-webflux-5.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/spring/webflux/v5_0/server/HandlerAdapterInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 71,93,118,134
+instrumentation/jdbc/library/src/main/java/io/opentelemetry/instrumentation/jdbc/internal/parser/DataDirectUrlParser.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 33,35
+instrumentation-docs/src/main/java/io/opentelemetry/instrumentation/docs/auditors/SuppressionListAuditor.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 18,24,33-34,139,171-173
+conventions/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 84,86
+instrumentation/azure-core/azure-core-1.36/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/azurecore/v1_36/AzureHttpClientInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 11,73-74
+docs/apidiffs/current_vs_latest/opentelemetry-micrometer-1.5.txt
+  s_56ec1eb8fd528a::t_2fc0414526581c 6
+instrumentation/jmx-metrics/library/src/test/java/io/opentelemetry/instrumentation/jmx/rules/containers/CamelTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 37
+instrumentation/nats/nats-2.17/testing/src/main/java/io/opentelemetry/instrumentation/nats/v2_17/AbstractNatsTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 35,37,124,127,133-135
+instrumentation/logback/logback-mdc-1.0/javaagent/src/addBaggageTest/java/io/opentelemetry/javaagent/instrumentation/logback/v1_0/LogbackWithBaggageTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 16,20
+instrumentation/opensearch/opensearch-java-3.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/opensearch/v3_0/OpenSearchQuerySanitizationDisabledTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 20,75
+instrumentation/vertx/vertx-sql-client/vertx-sql-client-4.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/vertx/sqlclient/v4_0/VertxSqlClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 25,32,80-81,160,209,257,352,382-383,385-392,394-412,417,423-427,432-433,440-441,446,449-451,530,591
+instrumentation/jetty/jetty-12.0/metadata.yaml
+  s_56ec1eb8fd528a::t_2fc0414526581c 12
+instrumentation/couchbase/couchbase-2.0/javaagent/src/version26Test/java/io/opentelemetry/javaagent/instrumentation/couchbase/v2_0/network/Couchbase26Util.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 89-92,97-100
+instrumentation/jmx-metrics/test-apps/test-webapp/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-22
+instrumentation/couchbase/couchbase-common/testing/src/main/java/io/opentelemetry/instrumentation/couchbase/springdata/CouchbaseConfig.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 14,26,29,36
+instrumentation/spring/spring-ws-2.0/test-schema/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-24
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-2.0-resteasy-3.1/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 35,37,47
+.github/config/latest-dep-versions.json
+  s_56ec1eb8fd528a::t_2fc0414526581c 25-27,66,285,447,625-639
+instrumentation/opentelemetry-api/opentelemetry-api-1.59/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/opentelemetryapi/v1_59/OpenTelemetryInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 26
+instrumentation-api-incubator/src/test/java/io/opentelemetry/instrumentation/api/incubator/semconv/faas/internal/FaasExceptionEventExtractorsTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 14,51
+javaagent-tooling/src/main/java/io/opentelemetry/javaagent/tooling/util/ClassLoaderValue.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8-9,25
+instrumentation/sofa-rpc-5.4/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/sofarpc/v5_4/SofaRpcAgentTraceChainTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-27
+testing/testing-common/test-field-targets/src/main/java/library/DisabledKeyClass.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-14
+instrumentation/grpc-1.6/library/src/test/java/io/opentelemetry/instrumentation/grpc/v1_6/GrpcStreamingTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 21-24,31-34
+instrumentation/jedis/jedis-common/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jedis/common/JedisRequestContext.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 91
+instrumentation/nats/nats-2.17/library/src/test/java/io/opentelemetry/instrumentation/nats/v2_17/NatsRequestTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,14,29,31,34-35
+instrumentation/executors/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/executors/JavaForkJoinTaskInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 21,56-59
+testing/javaagent-test-exporters/src/main/java/io/opentelemetry/javaagent/testing/util/KeysVerifyingPropagator.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 17-18
+instrumentation/servlet/servlet-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/servlet/v3_0/Servlet3ResponseSendAdvice.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 50,69
+instrumentation/opentelemetry-api/opentelemetry-api-1.0/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 70
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-common-3.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v3_0/test/SubResource.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-20
+instrumentation/rxjava/rxjava-3.1.1/library/src/main/java/io/opentelemetry/instrumentation/rxjava/v3_1_1/TracingAssembly.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 50-52
+instrumentation/internal/internal-reflection/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/internal/reflection/ReflectionInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 32,36
+.github/workflows/reusable-lint-check.yml
+  s_56ec1eb8fd528a::t_2fc0414526581c 22
+.github/instructions/instrumentation-library.instructions.md
+  s_56ec1eb8fd528a::t_2fc0414526581c 30,35,40,43
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-3.0-resteasy-6.0/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 27,29,36
+instrumentation/lettuce/lettuce-5.1/testing/src/main/java/io/opentelemetry/instrumentation/lettuce/v5_1/AbstractLettuceAsyncClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 115
+instrumentation/netty/netty-4.1/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/netty/v4_1/NettyChannelPipelineInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 28,74-75,77
+instrumentation/opentelemetry-api/opentelemetry-api-1.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/opentelemetryapi/v1_0/TracerTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 20,268
+instrumentation/spring/spring-webflux/spring-webflux-5.3/library/src/main/java/io/opentelemetry/instrumentation/spring/webflux/v5_3/internal/WebClientTracingFilter.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 6-22,36-38,40-41
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-2.0-wildfly-testing/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 14
+instrumentation/spring/spring-boot-autoconfigure/src/main/java/io/opentelemetry/instrumentation/spring/autoconfigure/EmbeddedConfigFile.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 31-32
+instrumentation/jaxws/jaxws-2.0-metro-2.2/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxws/v2_0/metro/v2_2/MetroHelper.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 41
+instrumentation/jedis/jedis-2.0/javaagent/src/version23Test/java/io/opentelemetry/javaagent/instrumentation/jedis/v2_0/Jedis23ReplyIsolationTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 306-310
+instrumentation/pulsar/pulsar-2.8/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/pulsar/v2_8/AbstractPulsarClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,32,58,66,95-102,104-105,111,121,123,130,137,139-141,183,190,192-194,247,249,266,268,281,297-298,305,315,320,335-336,359-360
+instrumentation/pulsar/pulsar-2.8/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/pulsar/v2_8/PulsarClientSuppressReceiveSpansTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 42,56,64,69,71-73,100,108-109,113,115-117,161,168-171,186,193,195-197,221,228-231,242,273,281-282,286,288-290,328,336-337,341,343-345,375,382,390-396,426,466-471,476,484-485,489
+instrumentation/armeria/armeria-1.3/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/armeria/v1_3/ArmeriaHttp2Test.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 24,85,116
+instrumentation/cassandra/cassandra-4.4/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/cassandra/v4_4/CassandraTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 9,63-71,88-93
+instrumentation/hibernate/testing/src/main/java/io/opentelemetry/javaagent/instrumentation/hibernate/ExperimentalTestHelper.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 10,14,41-50
+instrumentation/rocketmq/rocketmq-client-4.8/library/src/test/java/io/opentelemetry/instrumentation/rocketmqclient/v4_8/RocketMqClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 35,51
+instrumentation/sofa-rpc-5.4/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/sofarpc/v5_4/SofaRpcAgentTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-27
+instrumentation/spring/spring-rmi-4.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/spring/rmi/v4_0/client/ClientInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 59,82
+instrumentation/rabbitmq-2.7/javaagent/src/recoveryTest/java/io/opentelemetry/javaagent/instrumentation/rabbitmq/v2_7/RabbitMqRecoveryTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 79
+instrumentation/spring/spring-webmvc/spring-webmvc-3.1/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/spring/webmvc/v3_1/DispatcherServletInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 83,92,101,110
+instrumentation/xxl-job/xxl-job-2.3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/xxljob/v2_3_0/XxlJobInstrumentationModule.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 26-27
+.github/instructions/changelog.instructions.md
+  s_56ec1eb8fd528a::t_2fc0414526581c 11-13,18,21-31
+instrumentation/spring/spring-webflux/spring-webflux-5.3/library/src/main/java/io/opentelemetry/instrumentation/spring/webflux/v5_3/SpringWebfluxServerTelemetryBuilder.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 43
+instrumentation/vertx/vertx-kafka-client-3.6/testing/src/main/java/io/opentelemetry/javaagent/instrumentation/vertx/kafka/AbstractVertxKafkaTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 176-181,206,230-233,235
+instrumentation/scala-forkjoin-2.8/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/scala/forkjoin/v2_8/ScalaForkJoinTaskInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 16,20,60-63
+instrumentation-api/src/main/java/io/opentelemetry/instrumentation/api/internal/cache/weaklockfree/WeakConcurrentMap.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 23,35-38,48
+instrumentation/log4j/log4j-appender-2.17/testing/src/main/java/io/opentelemetry/instrumentation/log4j/appender/v2_17/AbstractLog4j2Test.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 177-178,200,221-222,248,285
+instrumentation-api-incubator/src/test/java/io/opentelemetry/instrumentation/api/incubator/semconv/http/HttpClientServerServiceAttributesExtractorTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 9,100,126
+instrumentation-docs/src/main/java/io/opentelemetry/instrumentation/docs/utils/FileManager.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 19,26-28,74,78
+instrumentation/hibernate/hibernate-4.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/hibernate/v4_0/AbstractHibernateTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 24-25,29-30,49
+instrumentation/rxjava/rxjava-2.0/library/src/main/java/io/opentelemetry/instrumentation/rxjava/v2_0/TracingConditionalSubscriber.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 31-32
+smoke-tests/images/grpc/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 12
+testing/testing-common/src/main/java/io/opentelemetry/instrumentation/testing/recording/YamlFileMappingsSource.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 6-22,62-64,71-72
+instrumentation/vertx/vertx-redis-client/vertx-redis-client-4.0/javaagent/src/testShared/java/io/opentelemetry/javaagent/instrumentation/vertx/redisclient/v4_0/VertxRedisClientErrorTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 22,434
+instrumentation/hibernate/hibernate-4.0/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 91
+javaagent-tooling/src/main/java/io/opentelemetry/javaagent/tooling/instrumentation/http/UrlTemplateRules.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 19
+instrumentation/opentelemetry-instrumentation-api/opentelemetry-instrumentation-api-1.14/test-instrumentation/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-3
+instrumentation/rxjava/rxjava-2.0/library/src/main/java/io/opentelemetry/instrumentation/rxjava/v2_0/TracingMaybeObserver.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 31-32
+instrumentation/google-http-client-1.19/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/googlehttpclient/v1_19/GoogleHttpRequestInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 62,69-71,112,134
+instrumentation/jedis/jedis-3.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/jedis/v3_0/JedisSentinel30ClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8-9,92-96,100-104,108-112,136-140,144-148
+instrumentation/ktor/ktor-2.0/library/src/test/kotlin/io/opentelemetry/instrumentation/ktor/v2_0/KtorServerHeaderSelectorTest.kt
+  s_56ec1eb8fd528a::t_2fc0414526581c 67-69
+instrumentation/quarkus-resteasy-reactive-1.11/quarkus-3.9-plugin/src/main/java/io/quarkus/gradle/tooling/GradleApplicationModelBuilder.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 359-360
+javaagent-tooling/src/testMissingType/java/io/opentelemetry/javaagent/tooling/bytebuddy/MissingTypeTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 63
+instrumentation/kafka/kafka-clients/kafka-clients-2.6/library/src/test/java/io/opentelemetry/instrumentation/kafkaclients/v2_6/WrapperTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 9,164,167-172,193,195-198,217
+instrumentation/kafka/kafka-connect-2.6/javaagent/src/unitTests/java/io/opentelemetry/javaagent/instrumentation/kafkaconnect/v2_6/KafkaConnectOwnershipTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 37
+instrumentation/xxl-job/xxl-job-common-1.9.2/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/xxljob/common/v1_9_2/XxlJobHelper.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 46
+instrumentation/elasticsearch/elasticsearch-transport-6.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/elasticsearch/transport/v6_0/Elasticsearch6TransportClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-14
+instrumentation/hibernate/hibernate-procedure-call-4.3/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 41
+.github/workflows/overhead-benchmark-daily.yml
+  s_56ec1eb8fd528a::t_2fc0414526581c 79
+instrumentation/nats/nats-2.17/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/nats/v2_17/MessageHandlerInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,28-31
+instrumentation/apache-dubbo-2.7/testing/src/main/java/io/opentelemetry/instrumentation/apachedubbo/v2_7/AbstractDubboAsyncTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 36,45-68,73,110-111,113
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-common-3.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v3_0/test/JaxRsTestApplication.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-23
+instrumentation/openai/openai-java-1.1/library/src/test/java/io/opentelemetry/instrumentation/openai/v1_1/ChatTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 27,123,212,332,445,587,674,767-768,861
+instrumentation/opensearch/opensearch-java-3.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/opensearch/v3_0/OpenSearchAwsSdk2TransportTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 21,276
+instrumentation/tomcat/tomcat-7.0/metadata.yaml
+  s_56ec1eb8fd528a::t_2fc0414526581c 59
+smoke-tests-otel-starter/spring-boot-common/src/main/java/io/opentelemetry/spring/smoketest/AbstractOtelSpringStarterSmokeTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 206-207
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-common-2.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v2_0/test/JaxRsInterfaceClassTestResourceSuper.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-15
+instrumentation/graphql-java/graphql-java-20.0/library/src/main/java/io/opentelemetry/instrumentation/graphql/v20_0/GraphQLTelemetryBuilder.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 17,28-30,33-34,84
+instrumentation/vertx/vertx-sql-client/vertx-sql-client-5.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/vertx/sqlclient/v5_0/QueryResultBuilderInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,13,44-45
+instrumentation/kafka/kafka-streams-0.11/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/kafkastreams/v0_11/KafkaStreamsSuppressReceiveSpansTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 190-194
+instrumentation/opentelemetry-instrumentation-api/opentelemetry-instrumentation-api-1.14/test-instrumentation/src/main/java/io/opentelemetry/javaagent/instrumentation/testing/AgentSpanTestingInstrumentationModule.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-25
+examples/distro/buildSrc/src/main/kotlin/otel.java-conventions.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 31,33
+instrumentation/play/play-ws/play-ws-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/playws/v1_0/PlayWsInstrumentationModule.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 46,49-50,53-63,67,73,88,90
+.github/scripts/instrumentations.sh
+  s_56ec1eb8fd528a::t_2fc0414526581c 82-83,93,95,97,100,140-141,148-151,209,211,250,276-277,282
+instrumentation/log4j/log4j-appender-2.17/library/README.md
+  s_56ec1eb8fd528a::t_2fc0414526581c 100-104,113-116
+instrumentation/log4j/log4j-context-data/log4j-context-data-2.7/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/log4j/contextdata/v2_7/Log4j27InstrumentationModule.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 27-28
+smoke-tests/extensions/test-extension/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-13
+instrumentation/executors/javaagent-common/src/main/java/io/opentelemetry/javaagent/instrumentation/executors/common/ForkJoinTaskAdviceHelper.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-52
+instrumentation/armeria/armeria-grpc-1.14/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/armeria/grpc/v1_14/ArmeriaGrpcClientBuilderInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 39-40
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-common-3.0/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-11
+instrumentation/lettuce/lettuce-4.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/lettuce/v4_0/LettuceSyncClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 20,153,179,276
+instrumentation/liberty/compile-stub/src/main/java/com/ibm/wsspi/http/channel/values/StatusCodes.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8
+instrumentation/servlet/servlet-2.2/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/servlet/v2_2/Servlet2Advice.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 43-44,68,73,131
+instrumentation-docs/src/main/resources/shared-config-definitions.yaml
+  s_56ec1eb8fd528a::t_2fc0414526581c 155-158,162-165
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-2.0-cxf-3.2/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/v2_0/cxf/v3_2/CxfRequestContextInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 16-17
+instrumentation/ktor/ktor-3.0/library/src/test/kotlin/io/opentelemetry/instrumentation/ktor/v3_0/KtorHttpClientTest.kt
+  s_56ec1eb8fd528a::t_2fc0414526581c 18,23
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-annotations-2.0/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-39
+instrumentation/reactor/reactor-netty/reactor-netty-1.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/reactornetty/v1_0/ReactorNettyClientSslTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 30,107,116,126,164,171,181,204
+.github/workflows/issue-management-stale-action.yml
+  s_56ec1eb8fd528a::t_2fc0414526581c 79
+instrumentation/redisson/redisson-3.17/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/redisson/v3_17/RedisConnectionInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 74
+instrumentation/executors/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/executors/JavaExecutorInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 150
+benchmark-overhead/gradle/wrapper/gradle-wrapper.properties
+  s_56ec1eb8fd528a::t_2fc0414526581c 3-4
+docs/declarative-configuration-example.yaml
+  s_56ec1eb8fd528a::t_2fc0414526581c 79-83,288-289,644-647,650-654
+instrumentation/azure-core/azure-core-1.53/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/azurecore/v1_53/AzureHttpClientInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 11,73-74
+instrumentation/graphql-java/graphql-java-12.0/metadata.yaml
+  s_56ec1eb8fd528a::t_2fc0414526581c 7-9,11
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-3.0-jersey-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/v3_0/jersey/v3_0/JerseyRequestContextInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 13-15
+instrumentation/hibernate/hibernate-4.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/hibernate/v4_0/SessionTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,12,20,69,93,176,200,203,319,342,418,425,452,458,478,637,661,715-719,726-730,746-750,757-759,764,783-785
+instrumentation/redisson/redisson-common-3.0/testing/src/main/java/io/opentelemetry/javaagent/instrumentation/redisson/AbstractRedissonClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 829-838,841-843,846,853,862-864,871-874,877-884,887-894
+.github/workflows/publish-smoke-test-spring-boot-images.yml
+  s_56ec1eb8fd528a::t_2fc0414526581c 30
+instrumentation/lettuce/lettuce-5.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/lettuce/v5_0/LettuceSyncClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 25,111,126,135,152
+instrumentation/clickhouse/clickhouse-client-v1-0.5/javaagent/src/unitTests/java/io/opentelemetry/javaagent/instrumentation/clickhouse/clientv1/v0_5/ClickHouseClientV1SingletonsTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-134
+instrumentation/jdbc/library/src/test/java/io/opentelemetry/instrumentation/jdbc/internal/JdbcServiceMappingTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 10,45,57,70
+instrumentation/opentelemetry-instrumentation-api/opentelemetry-instrumentation-api-1.14/test-instrumentation/src/main/java/io/opentelemetry/javaagent/instrumentation/testing/AgentSpanTesting.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-29
+instrumentation/runtime-telemetry/metadata.yaml
+  s_56ec1eb8fd528a::t_2fc0414526581c 23-27,35-39
+instrumentation/spring/spring-integration-4.1/library/src/main/java/io/opentelemetry/instrumentation/spring/integration/v4_1/MessageHeadersGetter.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 18-19,66-67
+instrumentation/hibernate/hibernate-4.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/hibernate/v4_0/CriteriaTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,12,63,79
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-annotations-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v3_0/JaxrsAnnotationsInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-181
+instrumentation/couchbase/couchbase-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/couchbase/v3_0/CouchbaseEnvironmentInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 11,35-37,40
+instrumentation/opentelemetry-instrumentation-api/opentelemetry-instrumentation-api-1.14/test-instrumentation/src/main/java/io/opentelemetry/javaagent/instrumentation/testing/MockHttpServerAttributesGetter.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-56
+instrumentation/spring/spring-ws-2.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/spring/ws/v2_0/AnnotatedMethodInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 72,87,95,104,110
+muzzle/src/main/java/io/opentelemetry/javaagent/tooling/muzzle/AgentCachingPoolStrategy.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 325-328,382,470,584-587
+instrumentation/vertx/vertx-sql-client/vertx-sql-client-5.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/vertx/sqlclient/v5_0/VertxSqlClientQueryState.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 41
+instrumentation/vertx/vertx-rx-java-3.5/javaagent/src/version41Test/java/io/opentelemetry/javaagent/instrumentation/vertx/rx/v3_5/server/VertxReactivePropagationTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 16
+instrumentation/cassandra/cassandra-4.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/cassandra/v4_0/CassandraTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 78-82,90-95
+examples/extension/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 111
+instrumentation/hibernate/hibernate-3.3/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/hibernate/v3_3/AbstractHibernateTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,10,38-39,42-43,59,103-104,108,112
+instrumentation/opentelemetry-api/opentelemetry-api-1.0/testing/src/main/java/io/opentelemetry/javaagent/instrumentation/opentelemetryapi/v1_0/TestInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 9,29-31
+instrumentation/rxjava/rxjava-3.1.1/library/src/main/java/io/opentelemetry/instrumentation/rxjava/v3_1_1/TracingObserver.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 31-32
+instrumentation/jmx-metrics/test-apps/test-webapp/src/main/java/io/opentelemetry/instrumentation/jmx/testapp/JakartaSimpleServlet.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-24
+instrumentation/jedis/jedis-2.0/javaagent/src/unitTests/java/io/opentelemetry/javaagent/instrumentation/jedis/v2_0/JedisErrorTypeTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8-9,84-85
+instrumentation/aws-sdk/aws-sdk-2.2/testing/src/main/java/io/opentelemetry/instrumentation/awssdk/v2_2/AbstractAws2ClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 552,555-556
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-common-2.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v2_0/test/JaxRsTestExceptionMapper.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-16
+instrumentation/jetty/jetty-11.0/metadata.yaml
+  s_56ec1eb8fd528a::t_2fc0414526581c 12
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-annotations-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v3_0/DefaultRequestContextInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-124
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-common-3.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v3_0/test/JaxRsInterface.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-16
+instrumentation/kafka/kafka-streams-0.11/javaagent/src/unitTests/java/io/opentelemetry/javaagent/instrumentation/kafkastreams/v0_11/KafkaStreamsSuppressionTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 37
+instrumentation/opensearch/opensearch-rest-common-1.0/testing/src/main/java/io/opentelemetry/javaagent/instrumentation/opensearch/rest/common/AbstractOpenSearchRestTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 26,221,307
+instrumentation/hibernate/hibernate-3.3/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/hibernate/v3_3/SessionTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 91,119,154,180,205,258,261,558
+instrumentation/servlet/servlet-5.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/servlet/v5_0/response/ResponseSendAdvice.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 50,72
+instrumentation/jdbc/testing/src/main/java/io/opentelemetry/instrumentation/jdbc/testing/AbstractJdbcInstrumentationTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 29,1382,1468,1577
+instrumentation/jetty-httpclient/jetty-httpclient-9.2/library/src/test/java/io/opentelemetry/instrumentation/jetty/httpclient/v9_2/JettyHttpClient9HeaderSelectorTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 123-126
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-2.0-resteasy-3.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/v2_0/resteasy/v3_0/Resteasy30RequestContextInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 13-15
+instrumentation/ktor/ktor-2.0/library/src/test/kotlin/io/opentelemetry/instrumentation/ktor/v2_0/KtorHttpClientTest.kt
+  s_56ec1eb8fd528a::t_2fc0414526581c 18,23
+instrumentation/rxjava/rxjava-3.0/library/src/main/java/io/opentelemetry/instrumentation/rxjava/v3_0/TracingObserver.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 31-32
+instrumentation/jetty-httpclient/jetty-httpclient-12.0/testing/src/main/java/io/opentelemetry/instrumentation/jetty/httpclient/v12_0/AbstractJettyClient12Test.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 160-176,181-214,259-262,268-271,283,307-319
+instrumentation/sofa-rpc-5.4/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 21,24-29,31,33-34
+instrumentation/tomcat/tomcat-10.0/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 44
+instrumentation-docs/src/main/java/io/opentelemetry/instrumentation/docs/utils/DeclarativeConfigYamlGenerator.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 30,44-45,534
+settings.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 3,10,163,182-183,293,372-374,377-380,428-430,545,616,702
+instrumentation/tomcat/tomcat-10.0/metadata.yaml
+  s_56ec1eb8fd528a::t_2fc0414526581c 59
+muzzle/src/main/java/io/opentelemetry/javaagent/tooling/ByteArrayUrl.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 52
+instrumentation/jedis/jedis-2.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/jedis/v2_0/JedisAggregateTargetTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8-9,95-99,104-108,139-142,146-149,170-176,209-222,239-244
+instrumentation/spring/spring-webflux/spring-webflux-5.3/library/src/main/java/io/opentelemetry/instrumentation/spring/webflux/v5_3/internal/TraceWebClientSubscriber.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 6-22,33-34
+instrumentation/lettuce/lettuce-4.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/lettuce/v4_0/LettuceAsyncCommandsInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 51-52,55,57-58,61,66,69-70,73,77,80-81
+.github/workflows/publish-petclinic-benchmark-image.yml
+  s_56ec1eb8fd528a::t_2fc0414526581c 50
+instrumentation/grizzly-2.3/metadata.yaml
+  s_56ec1eb8fd528a::t_2fc0414526581c 12
+instrumentation/hibernate/hibernate-6.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/hibernate/v6_0/AbstractHibernateTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 23-25,27-28,43
+instrumentation/pekko/pekko-actor-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/pekkoactor/v1_0/PekkoActorCellInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 13,49-51,68-71
+instrumentation/servlet/servlet-2.2/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/servlet/v2_2/Servlet2InstrumentationModule.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 31-32
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-common-2.0/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-11
+.fossa.yml
+  s_56ec1eb8fd528a::t_2fc0414526581c 114,585,1116,1119,1126-1131
+instrumentation/jmx-metrics/library/src/test/java/io/opentelemetry/instrumentation/jmx/rules/containers/WeblogicTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 144-145
+instrumentation/jmx-metrics/test-apps/test-webapp/src/main/java/io/opentelemetry/instrumentation/jmx/testapp/JavaxSimpleServlet.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-24
+instrumentation/jsf/jsf-mojarra-1.2/javaagent/src/test/resources/test-app-1.2-extra/META-INF/web-fragment.xml
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-9
+instrumentation/jetty-httpclient/jetty-httpclient-12.0/library/src/test/java/io/opentelemetry/instrumentation/jetty/httpclient/v12_0/JettyHttpClient12HeaderSelectorTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 126-129
+instrumentation/camel-2.20/javaagent/src/unitTests/java/io/opentelemetry/javaagent/instrumentation/camel/v2_20/CamelProcessMetricsTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-76
+instrumentation/finatra-2.9/javaagent/src/test/scala/io/opentelemetry/javaagent/instrumentation/finatra/v2_9/FinatraServerTest.scala
+  s_56ec1eb8fd528a::t_2fc0414526581c 34
+instrumentation/lettuce/lettuce-5.0/javaagent/src/testLettuce65/java/io/opentelemetry/javaagent/instrumentation/lettuce/v5_0/LettuceNativeTracingReactiveTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 58
+docs/instrumentation-list.yaml
+  s_56ec1eb8fd528a::t_2fc0414526581c 15-26,458-462,464,1173,1182,7616-7617,9948,9953-9960,9970,9974-9976,9978-9981,10001,10015,10025,10037,10041,10043-10048,10069,11148-11221,11652,11709,11766,13771,14401-14438,14531-14568,16192-16231,16437,16440,16447,16449-16450,16454,16460-16496,17058,17121,17169,17257,17582-17585,18104-18105,18658,18759,18806,18964
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-annotations-2.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v2_0/JaxrsAsyncResponseInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-97
+instrumentation/liberty/compile-stub/src/main/java/com/ibm/ws/http/dispatcher/internal/channel/HttpDispatcherLink.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 10
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-common-3.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v3_0/test/Resource.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-62
+instrumentation/kafka/kafka-clients/kafka-clients-2.6/library/src/test/java/io/opentelemetry/instrumentation/kafkaclients/v2_6/AbstractInterceptorsTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 9,221-222,243-244,261-262
+instrumentation/nats/nats-2.17/testing/src/main/java/io/opentelemetry/instrumentation/nats/v2_17/AbstractNatsDispatcherTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,146
+instrumentation/r2dbc-1.0/library/src/main/java/io/opentelemetry/instrumentation/r2dbc/v1_0/internal/R2dbcConnectionInfo.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 27
+instrumentation/reactor/reactor-3.1/library/src/main/java/io/opentelemetry/instrumentation/reactor/v3_1/TracingSubscriber.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 31-32
+instrumentation/java-http-client/testing/src/main/java/io/opentelemetry/instrumentation/javahttpclient/AbstractJavaHttpClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 16,163
+instrumentation/runtime-telemetry/test-webapp/src/main/java/io/opentelemetry/instrumentation/testapp/DummyApplication.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-8
+instrumentation/servlet/servlet-2.2/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/servlet/v2_2/Servlet2ResponseSendAdvice.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 51,75
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-common-2.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/common/v2_0/Jaxrs2RequestContextHelper.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-26
+instrumentation/spring/spring-security-config-6.0/javaagent/README.md
+  s_56ec1eb8fd528a::t_2fc0414526581c 13-14
+instrumentation/spring/spring-webflux/spring-webflux-5.3/library/src/test/java/io/opentelemetry/instrumentation/spring/webflux/v5_3/WebfluxServerHttpAttributesGetterTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-41
+gradle-plugins/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 53
+instrumentation/jedis/jedis-3.0/javaagent/src/jedis36Test/java/io/opentelemetry/javaagent/instrumentation/jedis/v3_0/Jedis36ClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8,61-64
+instrumentation/liberty/liberty-20.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/liberty/v20_0/LibertyWebAppInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 37,127-128
+.github/instructions/javaagent-advice.instructions.md
+  s_56ec1eb8fd528a::t_2fc0414526581c 2,25-30,52-56,60-61,91-96,98-102,116-118,149,151,153-155,157-158
+instrumentation/jms/jms-3.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/jms/v3_0/AbstractJms3Test.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 71,73-74,77-78,88,97,362-367
+instrumentation/elasticsearch/elasticsearch-transport-6.0/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 39-41
+instrumentation/jmx-metrics/test-apps/test-camel-app/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-46
+instrumentation/jaxrs/jaxrs-annotations-1.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/annotations/v1_0/HandlerData.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-183
+.github/workflows/zizmor.yml
+  s_56ec1eb8fd528a::t_2fc0414526581c 26
+instrumentation/jaxrs/jaxrs-annotations-1.0/metadata.yaml
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-11
+instrumentation/okhttp/okhttp-2.2/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/okhttp/v2_2/DispatcherInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 32
+instrumentation/reactor/reactor-netty/reactor-netty-1.0/javaagent/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 70-71
+instrumentation/aws-lambda/aws-lambda-events-common-2.2/library/src/main/java/io/opentelemetry/instrumentation/awslambdaevents/common/v2_2/internal/AwsLambdaSqsInstrumenterFactory.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 84
+smoke-tests/extensions/test-extension/src/main/java/io/opentelemetry/smoketest/extensions/inlined/SmokeInlinedInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-110
+.github/workflows/publish-smoke-test-fake-backend-images.yml
+  s_56ec1eb8fd528a::t_2fc0414526581c 103
+javaagent-tooling/src/main/java/io/opentelemetry/javaagent/tooling/instrumentation/HelperInjectionTypeTransformerImpl.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 8-9,46
+instrumentation/jaxrs/jaxrs-3.0/jaxrs-3.0-resteasy-6.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jaxrs/v3_0/resteasy/v6_0/ResteasyRequestContextInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 13-15
+smoke-tests/src/test/java/io/opentelemetry/smoketest/AbstractSpringBootSmokeTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 39
+instrumentation/jetty/jetty-8.0/metadata.yaml
+  s_56ec1eb8fd528a::t_2fc0414526581c 14
+smoke-tests-osgi/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 40,42
+testing/testing-common/test-field-targets/src/main/java/library/VirtualFieldTestClass.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-8
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-annotations-2.0/metadata.yaml
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-16
+dependencyManagement/build.gradle.kts
+  s_56ec1eb8fd528a::t_2fc0414526581c 9,83,109
+instrumentation/influxdb-2.4/javaagent/src/test24/java/io/opentelemetry/javaagent/instrumentation/influxdb/v2_4/InfluxDbClient24Test.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 11
+instrumentation/jms/jms-1.1/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/jms/v1_1/JmsMessageProducerInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 103,107-110,113-115,118-119,126,129-131,135-138,140,149,157-158,162-163,185,203,224-225,247-248,270-271,293-294
+instrumentation/kubernetes-client-7.0/javaagent/src/test/java/io/opentelemetry/javaagent/instrumentation/kubernetesclient/v7_0/KubernetesClientTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 19,101,154,208,270
+instrumentation/jaxrs/jaxrs-2.0/jaxrs-common-2.0/testing/src/main/java/io/opentelemetry/instrumentation/jaxrs/v2_0/test/JaxRsSuperClassTestResourceSuper.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-18
+instrumentation/couchbase/couchbase-3.1/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/couchbase/v3_1/CouchbaseEnvironmentInstrumentation.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 11,35-39,43
+instrumentation/akka/akka-http-10.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/akkahttp/v10_0/client/HttpHeaderSetter.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 34,36
+instrumentation/servlet/README.md
+  s_56ec1eb8fd528a::t_2fc0414526581c 5
+instrumentation/spring/spring-webflux/spring-webflux-5.3/testing/src/main/java/io/opentelemetry/instrumentation/spring/webflux/client/AbstractSpringWebfluxClientInstrumentationTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 18,206
+javaagent-bootstrap/src/main/java/io/opentelemetry/javaagent/bootstrap/DefineClassHelper.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 53
+smoke-tests/src/test/java/io/opentelemetry/smoketest/LegacySpringBootLogCorrelationSmokeTest.java
+  s_56ec1eb8fd528a::t_2fc0414526581c 33
+instrumentation/jsf/jsf-myfaces-1.2/javaagent/src/test/resources/test-app-1.2-extra/META-INF/web-fragment.xml
+  s_56ec1eb8fd528a::t_2fc0414526581c 1-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "f6afcb7f18818bc6da1301e83dbc34af791a0a88",
+  "prompts": {},
+  "sessions": {
+    "s_56ec1eb8fd528a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234db-5965-7b23-921c-aa4143f20635",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "yaoyinglong <906271196@qq.com>"
+    }
+  }
+}
