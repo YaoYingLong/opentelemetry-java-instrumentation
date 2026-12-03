@@ -1,0 +1,22 @@
+instrumentation/rocketmq/rocketmq-client-5.0/javaagent/src/unitTests/java/io/opentelemetry/javaagent/instrumentation/rocketmqclient/v5_0/CompletableFutureWrapperTest.java
+  s_fba8d26cea6852::t_9c9ab3efed069c 131-132,134,139-142,160
+  s_fba8d26cea6852::t_a49c15d538e8ad 133,135-138,143-159
+instrumentation/rocketmq/rocketmq-client-5.0/javaagent/src/main/java/io/opentelemetry/javaagent/instrumentation/rocketmqclient/v5_0/CompletableFutureWrapper.java
+  s_fba8d26cea6852::t_d48a9bac3718ad 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "8d7484712455a8ad1b2eec63a24eb9a9b297c043",
+  "prompts": {},
+  "sessions": {
+    "s_fba8d26cea6852": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b1d-f556-7d72-821d-c4132abb3a43",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "yaoyinglong <906271196@qq.com>"
+    }
+  }
+}
