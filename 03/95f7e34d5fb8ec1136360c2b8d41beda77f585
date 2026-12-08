@@ -1,0 +1,32 @@
+instrumentation/rocketmq/rocketmq-client-4.8/testing/src/main/java/io/opentelemetry/instrumentation/rocketmqclient/v4_8/AbstractRocketMqClientTest.java
+  s_57d37d32fbb289::t_aae143c35f48b9 501
+instrumentation/rocketmq/rocketmq-client-4.8/library/src/test/java/io/opentelemetry/instrumentation/rocketmqclient/v4_8/RocketMqInstrumenterFactoryTest.java
+  s_57d37d32fbb289::t_aae143c35f48b9 72,95,127,164
+instrumentation/rocketmq/rocketmq-client-4.8/javaagent/src/main/java/io/opentelemetry/instrumentation/rocketmqclient/v4_8/RocketMqBatchSendHelper.java
+  s_57d37d32fbb289::t_804bb117022014 183
+CHANGELOG.md
+  s_57d37d32fbb289::t_804bb117022014 11-13
+instrumentation/rocketmq/rocketmq-client-4.8/library/README.md
+  s_57d37d32fbb289::t_804bb117022014 49-51
+instrumentation/rocketmq/rocketmq-client-4.8/library/src/main/java/io/opentelemetry/instrumentation/rocketmqclient/v4_8/RocketMqInstrumenterFactory.java
+  s_57d37d32fbb289::t_804bb117022014 29,173-175
+  s_57d37d32fbb289::t_e0a4e2cd100087 172
+instrumentation-api-incubator/src/main/java/io/opentelemetry/instrumentation/api/incubator/semconv/net/internal/ServerEndpointUtil.java
+  s_57d37d32fbb289::t_804bb117022014 78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "0395f7e34d5fb8ec1136360c2b8d41beda77f585",
+  "prompts": {},
+  "sessions": {
+    "s_57d37d32fbb289": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2558f-77c1-7b60-99b5-cffb8629bee5",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "yaoyinglong <906271196@qq.com>"
+    }
+  }
+}
