@@ -1,0 +1,19 @@
+instrumentation/rocketmq/rocketmq-client-4.8/library/src/test/java/io/opentelemetry/instrumentation/rocketmqclient/v4_8/RocketMqProducerWrapperTest.java
+  s_a9bf6912dbca6a::t_3a01da0aba0876 485,510
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "f48becc2afa23a876af3c2f724135e3f517b38c6",
+  "prompts": {},
+  "sessions": {
+    "s_a9bf6912dbca6a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25887-6c99-7b92-8804-94ed094392c5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yaoyinglong <906271196@qq.com>"
+    }
+  }
+}
